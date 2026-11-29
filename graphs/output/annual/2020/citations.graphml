@@ -1,0 +1,4155 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d5" for="edge" attr.name="year" attr.type="long" />
+  <key id="d4" for="node" attr.name="author_count" attr.type="long" />
+  <key id="d3" for="node" attr.name="origin" attr.type="string" />
+  <key id="d2" for="node" attr.name="venue" attr.type="string" />
+  <key id="d1" for="node" attr.name="year" attr.type="long" />
+  <key id="d0" for="node" attr.name="title" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="conf/aaai/0008RW20">
+      <data key="d0">Reasoning about Political Bias in Content Moderation.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aaai/AcharyyaDCT20">
+      <data key="d0">FairyTED: A Fair Rating Predictor for TED Talk Data.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/AglinNS20">
+      <data key="d0">Learning Optimal Decision Trees Using Caching Branch-and-Bound Search.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aaai/AlipourSYZB20">
+      <data key="d0">A Study on Multimodal and Interactive Explanations for Visual Question Answering.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/aaai/ArakiVLVDR20">
+      <data key="d0">Deep Bayesian Nonparametric Learning of Rules and Plans from Demonstrations with a Learned Automaton Prior.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/aaai/BehzadanB20">
+      <data key="d0">Founding The Domain of AI Forensics.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aaai/Bhardwaj20">
+      <data key="d0">Towards Adversarially Robust Knowledge Graph Embeddings.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aaai/BurdenH20">
+      <data key="d0">Exploring AI Safety in Degrees: Generality, Capability and Control.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aaai/ChenJ20">
+      <data key="d0">LS-Tree: Model Interpretation When the Data Are Linguistic.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aaai/ChiangYC20">
+      <data key="d0">An Empirical Study of Content Understanding in Conversational Question Answering.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aaai/ChiappaJSPJA20">
+      <data key="d0">A General Approach to Fairness with Optimal Transport.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/aaai/ChoiFBB20">
+      <data key="d0">Learning Fair Naive Bayes Classifiers by Discovering and Eliminating Discrimination Patterns.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/ChopraSMS20">
+      <data key="d0">Hindi-English Hate Speech Detection: Author Profiling, Debiasing, and Practical Perspectives.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/DeKGG20">
+      <data key="d0">Regression under Human Assistance.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/DevLPS20">
+      <data key="d0">On Measuring and Mitigating Biased Inferences of Word Embeddings.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/DickinsonGDSK20">
+      <data key="d0">Inferring Nighttime Satellite Imagery from Human Mobility.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/aaai/DingZLWYP20">
+      <data key="d0">Differentially Private and Fair Classification via Calibrated Functional Mechanism.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/aaai/DuPDP20">
+      <data key="d0">Fairness in Network Representation by Latent Structural Heterogeneity in Observational Data.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/Endriss20a">
+      <data key="d0">Analysis of One-to-One Matching Mechanisms via SAT Solving: Impossibilities for Universal Axioms.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aaai/FengCDX20">
+      <data key="d0">Adversarial Attack on Deep Product Quantization Network for Image Retrieval.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/FennerP20">
+      <data key="d0">Privacy-Preserving Gaussian Process Regression - A Modular Approach to the Application of Homomorphic Encryption.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aaai/GoldsmithBDGST20">
+      <data key="d0">Assessing Ethical Thinking about AI.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/aaai/GongZ20">
+      <data key="d0">What Is It You Really Want of Me? Generalized Reward Learning with Biased Beliefs about Domain Dynamics.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aaai/GreenC20">
+      <data key="d0">Algorithm-in-the-Loop Decision Making.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aaai/HarderBP20">
+      <data key="d0">Interpretable and Differentially Private Predictions.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aaai/HuaiWMZ20">
+      <data key="d0">Towards Interpretation of Pairwise Learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/JainLM020">
+      <data key="d0">Maximizing Overall Diversity for Improved Uncertainty Estimates in Deep Ensembles.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/Jaiswal20">
+      <data key="d0">Interpreting Multimodal Machine Learning Models Trained for Emotion Recognition to Address Robustness and Privacy Concerns.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aaai/JanIM20">
+      <data key="d0">AI Trust in Business Processes: The Need for Process-Aware Explanations.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aaai/KamoiK20">
+      <data key="d0">Out-of-Distribution Detection with Likelihoods Assigned by Deep Generative Models Using Multimodal Prior Distributions.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aaai/KhademiH20">
+      <data key="d0">Algorithmic Bias in Recidivism Prediction: A Causal Perspective (Student Abstract).</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aaai/KimKPL20">
+      <data key="d0">REST: Performance Improvement of a Black Box Model via RL-Based Spatial Transformation.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/LamraniBG20a">
+      <data key="d0">Toward Operational Safety Verification of AI-Enabled CPS (Student Abstract).</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aaai/LauscherGPV20">
+      <data key="d0">A General Framework for Implicit and Explicit Debiasing of Distributional Word Vector Spaces.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/LevineF20">
+      <data key="d0">Robustness Certificates for Sparse Adversarial Attacks by Randomized Ablation.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aaai/LiFANZ20">
+      <data key="d0">MRI Reconstruction with Interpretable Pixel-Wise Operations Using Reinforcement Learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/aaai/LiuHLHLCFCYY20">
+      <data key="d0">FedVision: An Online Visual Object Detection Platform Powered by Federated Learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">10</data>
+    </node>
+    <node id="conf/aaai/MaGWZWRTGM20">
+      <data key="d0">AdaCare: Explainable Clinical Health Status Representation Learning via Scale-Adaptive Feature Extraction and Recalibration.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">9</data>
+    </node>
+    <node id="conf/aaai/MaZLHC20">
+      <data key="d0">Adversarial Dynamic Shapelet Networks.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/aaai/MohseniPSW20">
+      <data key="d0">Practical Solutions for Machine Learning Safety in Autonomous Vehicles.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/MohseniPYW20">
+      <data key="d0">Self-Supervised Learning for Generalizable Out-of-Distribution Detection.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/NarasimhanCGW20">
+      <data key="d0">Pairwise Fairness for Ranking and Regression.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/RanzatoZ20">
+      <data key="d0">Abstract Interpretation of Decision Tree Ensemble Classifiers.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aaai/Rios20">
+      <data key="d0">FuzzE: Fuzzy Fairness Evaluation of Offensive Language Classifiers on African-American English.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aaai/SakaguchiBBC20">
+      <data key="d0">WinoGrande: An Adversarial Winograd Schema Challenge at Scale.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/SambaturuGDRVW20">
+      <data key="d0">Efficient Algorithms for Generating Provably Near-Optimal Cluster Descriptors for Explainability.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/aaai/SenG20">
+      <data key="d0">Towards Socially Responsible AI: Cognitive Bias-Aware Multi-Objective Learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aaai/SensoyKCS20">
+      <data key="d0">Uncertainty-Aware Deep Classifiers Using Generative Models.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/SernaMFCOR20">
+      <data key="d0">Algorithmic Discrimination: Formulation and Exploration in Deep Learning-based Face Biometrics.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/aaai/ShuLQY20">
+      <data key="d0">Identifying Model Weakness with Adversarial Examiner.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/SreedharanCMK20">
+      <data key="d0">Hierarchical Expertise-Level Modeling for User Specific Robot-Behavior Explanations.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/StachuraGZ20">
+      <data key="d0">Leakage-Robust Classifier via Mask-Enhanced Training (Student Abstract).</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aaai/TomsettHCGP20">
+      <data key="d0">Sanity Checks for Saliency Metrics.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/aaai/Tulli20">
+      <data key="d0">Explainability in Autonomous Pedagogical Agents.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aaai/WangAK20">
+      <data key="d0">Supervised Discovery of Unknown Unknowns through Test Sample Mining (Student Abstract).</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aaai/WangTS20">
+      <data key="d0">Federated Latent Dirichlet Allocation: A Local Differential Privacy Based Framework.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aaai/WangW020">
+      <data key="d0">Bounded Incentives in Manipulating the Probabilistic Serial Rule.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aaai/WangZHZS20">
+      <data key="d0">Dynamic Network Pruning with Interpretable Layerwise Channel Selection.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/aaai/WuPHKCZ0D20">
+      <data key="d0">Regional Tree Regularization for Interpretability in Deep Neural Networks.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">8</data>
+    </node>
+    <node id="conf/aaai/XiaoTSC020">
+      <data key="d0">Adversarial Learning of Privacy-Preserving and Task-Oriented Representations.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/aaai/YanH20">
+      <data key="d0">Fairness-Aware Demand Prediction for New Mobility.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aaai/YangAZHZXLX20">
+      <data key="d0">Gated Convolutional Networks with Hybrid Connectivity for Image Classification.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">8</data>
+    </node>
+    <node id="conf/aaai/YangF20">
+      <data key="d0">A Causal Inference Method for Reducing Gender Bias in Word Embedding Relations.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aaai/ZhangDS20">
+      <data key="d0">Querying to Find a Safe Policy under Uncertain Safety Constraints in Markov Decision Processes.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aaai/ZhongWTZ0S20">
+      <data key="d0">Iteratively Questioning and Answering for Interpretable Legal Judgment Prediction.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/aaai/ZhouZCH20">
+      <data key="d0">Evaluating Commonsense in Pre-Trained Language Models.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.aacl-main.46">
+      <data key="d0">A Survey of the State of Explainable AI for Natural Language Processing</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.aacl-main.72">
+      <data key="d0">Explaining Word Embeddings via Disentangled Representation</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.aacl-main.76">
+      <data key="d0">Robustness and Reliability of Gender Bias Assessment in Word Embeddings: The Role of Base Pairs</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.aacl-main.79">
+      <data key="d0">From Hero to Z\'eroe: A Benchmark of Low-Level Adversarial Attacks</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.acl-main.123">
+      <data key="d0">Improving Truthfulness of Headline Generation</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.acl-main.244">
+      <data key="d0">Pretrained Transformers Improve Out-of-Distribution Robustness</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.acl-main.260">
+      <data key="d0">Gender Bias in Multilingual Embeddings and Cross-Lingual Transfer</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="2020.acl-main.264">
+      <data key="d0">Mitigating Gender Bias Amplification in Distribution by Posterior Regularization</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.acl-main.265">
+      <data key="d0">Towards Understanding Gender Bias in Relation Extraction</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">11</data>
+    </node>
+    <node id="2020.acl-main.286">
+      <data key="d0">Towards Interpretable Clinical Diagnosis with Bayesian Network Ensembles Stacked on Entity-Aware CNNs</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="2020.acl-main.380">
+      <data key="d0">Demographics Should Not Be the Reason of Toxicity: Mitigating Discrimination in Text Classifications with Instance Weighting</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.acl-main.386">
+      <data key="d0">Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.acl-main.387">
+      <data key="d0">Towards Transparent and Explainable Attention Models</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.acl-main.404">
+      <data key="d0">Masking Actor Information Leads to Fairer Political Claims Detection</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.acl-main.409">
+      <data key="d0">Learning to Faithfully Rationalize by Construction</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.acl-main.418">
+      <data key="d0">Toward Gender-Inclusive Coreference Resolution</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.acl-main.431">
+      <data key="d0">Interpreting Pretrained Contextualized Representations via Reductions to Static Embeddings</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.acl-main.432">
+      <data key="d0">Learning to Deceive with Attention-Based Explanations</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="2020.acl-main.442">
+      <data key="d0">Beyond Accuracy: Behavioral Testing of NLP Models with CheckList</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.acl-main.450">
+      <data key="d0">Asking and Answering Questions to Evaluate the Factual Consistency of Summaries</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.acl-main.484">
+      <data key="d0">Double-Hard Debias: Tailoring Word Embeddings for Gender Bias Mitigation</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.acl-main.488">
+      <data key="d0">Towards Debiasing Sentence Representations</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.acl-main.491">
+      <data key="d0">Evaluating Explainable AI: Which Algorithmic Explanations Help Users Predict Model Behavior?</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.acl-main.494">
+      <data key="d0">Generating Hierarchical Explanations on Text Classification via Feature Interaction Detection</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.acl-main.575">
+      <data key="d0">Instance-Based Learning of Span Representations: A Case Study through Named Entity Recognition</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">7</data>
+    </node>
+    <node id="2020.acl-main.619">
+      <data key="d0">Gender in Danger? Evaluating Speech Translation Technology on the MuST-SHE Corpus</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.acl-main.690">
+      <data key="d0">Reducing Gender Bias in Neural Machine Translation as a Domain Adaptation Problem</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.acl-main.719">
+      <data key="d0">Rationalizing Medical Relation Prediction from Corpus-level Statistics</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.acl-main.727">
+      <data key="d0">A negative case analysis of visual grounding methods for VQA</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.acl-main.769">
+      <data key="d0">End-to-End Bias Mitigation by Modelling Biases in Corpora</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.acl-main.770">
+      <data key="d0">Mind the Trade-off: Debiasing NLU Models without Degrading the In-distribution Performance</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.acl-main.773">
+      <data key="d0">Towards Robustifying NLI Models Against Lexical Dataset Biases</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.acl-srw.1">
+      <data key="d0">Adaptive Transformers for Learning Multimodal Representations</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="2020.acl-tutorials.1">
+      <data key="d0">Interpretability and Analysis in Neural NLP</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.alw-1.1">
+      <data key="d0">Online Abuse and Human Rights: WOAH Satellite Session at RightsCon 2020</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.alw-1.18">
+      <data key="d0">In Data We Trust: A Critical Analysis of Hate Speech Detection Datasets</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.alw-1.21">
+      <data key="d0">Identifying and Measuring Annotator Bias Based on Annotators' Demographic Characteristics</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.alw-1.22">
+      <data key="d0">Investigating Annotator Bias with a Graph-Based Approach</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.alw-1.7">
+      <data key="d0">Impact of Politically Biased Data on Hate Speech Classification</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.alw-1.8">
+      <data key="d0">Reducing Unintended Identity Bias in Russian Hate Speech Detection</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.bea-1.17">
+      <data key="d0">Interpreting Neural CWI Classifiers' Weights as Vocabulary Size</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="2020.blackboxnlp-1.10">
+      <data key="d0">The Explanation Game: Towards Prediction Explainability through Sparse Communication</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.blackboxnlp-1.14">
+      <data key="d0">The elephant in the interpretability room: Why use attention as explanation when we have saliency methods?</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.blackboxnlp-1.28">
+      <data key="d0">Evaluating Attribution Methods using White-Box LSTMs</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="2020.blackboxnlp-1.29">
+      <data key="d0">Defining Explanation in an AI Context</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.blackboxnlp-1.32">
+      <data key="d0">diagNNose: A Library for Neural Activation Analysis</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="2020.coling-industry.21">
+      <data key="d0">Uncertainty Modeling for Machine Comprehension Systems using Efficient Bayesian Neural Networks</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.coling-main.127">
+      <data key="d0">DoLFIn: Distributions over Latent Features for Interpretability</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.coling-main.286">
+      <data key="d0">RANCC: Rationalizing Neural Networks via Concept Clustering</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.coling-main.350">
+      <data key="d0">Breeding Gender-aware Direct Speech Translation Systems</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="2020.coling-main.390">
+      <data key="d0">Does Gender Matter? Towards Fairness in Dialogue Systems</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.coling-main.446">
+      <data key="d0">Monolingual and Multilingual Reduction of Gender Bias in Contextualized Representations</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.coling-main.456">
+      <data key="d0">Explain by Evidence: An Explainable Memory-based Neural Network for Question Answering</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">7</data>
+    </node>
+    <node id="2020.coling-main.85">
+      <data key="d0">Financial Sentiment Analysis: An Investigation into Common Mistakes and Silver Bullets</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.conll-1.17">
+      <data key="d0">When is a bishop not like a rook? When it's like a rabbi! Multi-prototype BERT embeddings for estimating semantic relationships</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.conll-1.48">
+      <data key="d0">An Empirical Study on Model-agnostic Debiasing Strategies for Robust Natural Language Inference</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="2020.conll-1.8">
+      <data key="d0">How to Probe Sentence Embeddings in Low-Resource Languages: On Structural Design Choices for Probing Task Evaluation</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.eamt-1.67">
+      <data key="d0">DeepSPIN: Deep Structured Prediction for Natural Language Processing</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="2020.emnlp-demos.15">
+      <data key="d0">The Language Interpretability Tool: Extensible, Interactive Visualizations and Analysis for NLP Models</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">11</data>
+    </node>
+    <node id="2020.emnlp-main.102">
+      <data key="d0">Calibrated Language Model Fine-Tuning for In- and Out-of-Distribution Data</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.emnlp-main.143">
+      <data key="d0">Multimodal Routing: Improving Local and Global Interpretability of Multimodal Language Analysis</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="2020.emnlp-main.154">
+      <data key="d0">CrowS-Pairs: A Challenge Dataset for Measuring Social Biases in Masked Language Models</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.emnlp-main.155">
+      <data key="d0">LOGAN: Local Group Bias Detection by Clustering</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.emnlp-main.199">
+      <data key="d0">Comparative Evaluation of Label-Agnostic Selection Bias in Multilingual Hate Speech Datasets</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.emnlp-main.209">
+      <data key="d0">Type B Reflexivization as an Unambiguous Testbed for Multilingual Multi-Task Gender Bias</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="2020.emnlp-main.23">
+      <data key="d0">Multi-Dimensional Gender Bias Classification</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.emnlp-main.232">
+      <data key="d0">Exploring the Linear Subspace Hypothesis in Gender Bias Mitigation</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.emnlp-main.24">
+      <data key="d0">FIND: Human-in-the-Loop Debugging Deep Text Classifiers</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.emnlp-main.255">
+      <data key="d0">Interpretation of NLP models through input marginalization</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.emnlp-main.263">
+      <data key="d0">A Diagnostic Study of Explainability Techniques for Text Classification</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.emnlp-main.302">
+      <data key="d0">Exposing Shallow Heuristics of Relation Extraction Models with Challenge Data</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.emnlp-main.327">
+      <data key="d0">Human-centric dialog training via offline reinforcement learning</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">8</data>
+    </node>
+    <node id="2020.emnlp-main.335">
+      <data key="d0">Are ``Undocumented Workers'' the Same as ``Illegal Aliens''? Disentangling Denotation and Connotation in Vector Spaces</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.emnlp-main.345">
+      <data key="d0">Learning Explainable Linguistic Expressions with Neural Inductive Logic Programming for Sentence Classification</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">7</data>
+    </node>
+    <node id="2020.emnlp-main.347">
+      <data key="d0">Learning Variational Word Masks to Improve the Interpretability of Neural Text Classifiers</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.emnlp-main.393">
+      <data key="d0">Utility is in the Eye of the User: A Critique of NLP Leaderboards</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.emnlp-main.418">
+      <data key="d0">Seq2Edits: Sequence Transduction Using Span-level Edit Operations</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.emnlp-main.44">
+      <data key="d0">Unsupervised Discovery of Implicit Gender Bias</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.emnlp-main.548">
+      <data key="d0">Towards Interpretable Reasoning over Paragraph Effects in Situation</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="2020.emnlp-main.56">
+      <data key="d0">De-Biased Court's View Generation with Causality</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">9</data>
+    </node>
+    <node id="2020.emnlp-main.595">
+      <data key="d0">Debiasing knowledge graph embeddings</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.emnlp-main.602">
+      <data key="d0">PowerTransformer: Unsupervised Controllable Revision for Biased Language Correction</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.emnlp-main.613">
+      <data key="d0">Towards Debiasing NLU Models from Unknown Biases</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.emnlp-main.64">
+      <data key="d0">Mitigating Gender Bias for Neural Dialogue Generation with Adversarial Learning</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.emnlp-main.656">
+      <data key="d0">Queens are Powerful too: Mitigating Gender Bias in Dialogue Generation</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.emnlp-main.746">
+      <data key="d0">Dataset Cartography: Mapping and Diagnosing Datasets with Training Dynamics</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">7</data>
+    </node>
+    <node id="2020.emnlp-main.99">
+      <data key="d0">Scalable Multi-Hop Relational Reasoning for Knowledge-Aware Question Answering</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.emnlp-tutorials.1">
+      <data key="d0">Machine Reasoning: Technology, Dilemma and Future</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.evalnlgeval-1.2">
+      <data key="d0">``This is a Problem, Don't You Agree?'' Framing and Bias in Human Evaluation for Natural Language Generation</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.findings-emnlp.123">
+      <data key="d0">TextHide: Tackling Data Privacy in Language Understanding Tasks</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="2020.findings-emnlp.198">
+      <data key="d0">Zero-Shot Rationalization by Multi-Task Transfer Learning from Question Answering</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="2020.findings-emnlp.243">
+      <data key="d0">Unsupervised Expressive Rules Provide Explainability and Assist Human Experts Grasping New Domains</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="2020.findings-emnlp.253">
+      <data key="d0">Natural Language Rationales with Full-Stack Visual Reasoning: From Pixels to Semantic Frames to Commonsense Graphs</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.findings-emnlp.254">
+      <data key="d0">Corpora Evaluation and System Bias Detection in Multi-document Summarization</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.findings-emnlp.266">
+      <data key="d0">Assessing Robustness of Text Classification through Maximal Safe Radius Computation</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.findings-emnlp.280">
+      <data key="d0">Neutralizing Gender Bias in Word Embeddings with Latent Disentanglement and Counterfactual Generation</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.findings-emnlp.311">
+      <data key="d0">UNQOVERing Stereotyping Biases via Underspecified Questions</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="2020.findings-emnlp.353">
+      <data key="d0">Weakly- and Semi-supervised Evidence Extraction</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.findings-emnlp.65">
+      <data key="d0">Rethinking Self-Attention: Towards Interpretability in Neural Parsing</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.findings-emnlp.7">
+      <data key="d0">Reducing Sentiment Bias in Language Models via Counterfactual Evaluation</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">9</data>
+    </node>
+    <node id="2020.gebnlp-1.1">
+      <data key="d0">Unmasking Contextual Stereotypes: Measuring and Mitigating BERT's Gender Bias</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.gebnlp-1.2">
+      <data key="d0">Interdependencies of Gender and Race in Contextualized Word Embeddings</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.gebnlp-1.3">
+      <data key="d0">Fine-tuning Neural Machine Translation on Gender-Balanced Datasets</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.gebnlp-1.4">
+      <data key="d0">Neural Machine Translation Doesn't Translate Gender Coreference Right Unless You Make It</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.gebnlp-1.5">
+      <data key="d0">Can Existing Methods Debias Languages Other than English? First Attempt to Analyze and Mitigate Japanese Word Embeddings</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.gebnlp-1.6">
+      <data key="d0">Evaluating Bias In Dutch Word Embeddings</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.gebnlp-1.7">
+      <data key="d0">Conversational Assistants and Gender Stereotypes: Public Perceptions and Desiderata for Voice Personas</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.gebnlp-1.8">
+      <data key="d0">Semi-Supervised Topic Modeling for Gender Bias Discovery in English and Swedish</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.icon-main.9">
+      <data key="d0">Inducing Interpretability in Knowledge Graph Embeddings</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.intexsempar-1.1">
+      <data key="d0">QA2Explanation: Generating and Evaluating Explanations for Question Answering Systems over Knowledge Graph</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.jeptalnrecital-jep.28">
+      <data key="d0">Repr\'esentation du genre dans des donn\'ees open source de parole (Gender representation in open source speech resources 1 With the rise of artificial intelligence (AI) and the growing use of deep-learning architectures, the question of ethics and transparency in AI systems has become a central concern within the research community)</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.lrec-1.180">
+      <data key="d0">Multilingual Twitter Corpus and Baselines for Evaluating Demographic Bias in Hate Speech Recognition</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.lrec-1.406">
+      <data key="d0">Corpora of Disordered Speech in the Light of the GDPR: Two Use Cases from the DELAD Initiative</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.lrec-1.550">
+      <data key="d0">CodE Alltag 2.0 --- A Pseudonymized German-Language Email Corpus</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.lrec-1.667">
+      <data key="d0">SQuAD2-CR: Semi-supervised Annotation for Cause and Rationales for Unanswerability in SQuAD 2.0</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.lrec-1.796">
+      <data key="d0">Artie Bias Corpus: An Open Dataset for Detecting Demographic Bias in Speech Applications</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.lrec-1.813">
+      <data key="d0">Gender Representation in Open Source Speech Resources</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.lrec-1.846">
+      <data key="d0">HypoNLI: Exploring the Artificial Patterns of Hypothesis-only Bias in Natural Language Inference</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.lrec-1.850">
+      <data key="d0">Towards the Necessity for Debiasing Natural Language Inference Datasets</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="2020.nl4xai-1.11">
+      <data key="d0">Toward Natural Language Mitigation Strategies for Cognitive Biases in Recommender Systems</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.nl4xai-1.13">
+      <data key="d0">Learning from Explanations and Demonstrations: A Pilot Study</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="2020.nl4xai-1.2">
+      <data key="d0">Bias in AI-systems: A multi-step approach</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="2020.nl4xai-1.5">
+      <data key="d0">The Natural Language Pipeline, Neural Text Generation and Explainability</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.nl4xai-1.6">
+      <data key="d0">Towards Harnessing Natural Language Generation to Explain Black-box Models</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.nl4xai-1.7">
+      <data key="d0">Explaining Bayesian Networks in Natural Language: State of the Art and Challenges</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.nlpcss-1.11">
+      <data key="d0">Is Wikipedia succeeding in reducing gender bias? Assessing changes in gender bias in Wikipedia using word embeddings</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="2020.nlposs-1.5">
+      <data key="d0">Fair Embedding Engine: A Library for Analyzing and Mitigating Gender Bias in Word Embeddings</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.repl4nlp-1.17">
+      <data key="d0">Staying True to Your Word: (How) Can Attention Become Explanation?</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.signlang-1.15">
+      <data key="d0">Approaches to the Anonymisation of Sign Language Corpora</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="2020.socialnlp-1.2">
+      <data key="d0">Demoting Racial Bias in Hate Speech Detection</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.stoc-1.4">
+      <data key="d0">A Privacy Preserving Data Publishing Middleware for Unstructured, Textual Social Media Data</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.sustainlp-1.6">
+      <data key="d0">Efficient Estimation of Influence of a Training Instance</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.trac-1.22">
+      <data key="d0">Offensive Language Detection Explained</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.wanlp-1.17">
+      <data key="d0">AraWEAT: Multidimensional Analysis of Biases in Arabic Word Embeddings</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2020.winlp-1.25">
+      <data key="d0">Towards Mitigating Gender Bias in a decoder-based Neural Machine Translation model by Adding Contextual Information</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.winlp-1.27">
+      <data key="d0">Defining and Evaluating Fair Natural Language Generation</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="2020.wmt-1.39">
+      <data key="d0">Gender Coreference and Bias Evaluation at WMT 2020</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="2020.wmt-1.73">
+      <data key="d0">Mitigating Gender Bias in Machine Translation with Target Gender Annotations</data>
+      <data key="d1">2020</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/0001LLCCWNY20">
+      <data key="d0">A Fairness-aware Incentive Scheme for Federated Learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">8</data>
+    </node>
+    <node id="conf/aies/AvinGF20">
+      <data key="d0">Exploring AI Futures Through Role Play.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/Belfield20">
+      <data key="d0">Activism by the AI Community: Analysing Recent Achievements and Future Prospects.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aies/BirhaneD20">
+      <data key="d0">Robot Rights?: Let's Talk about Human Welfare Instead.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aies/Cave20">
+      <data key="d0">The Problem with Intelligence: Its Value-Laden History and the Future of AI.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aies/ChanDMCDBS20">
+      <data key="d0">Artificial Artificial Intelligence: Measuring Influence of AI 'Assessments' on Moral Decision-Making.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">7</data>
+    </node>
+    <node id="conf/aies/ChenH20">
+      <data key="d0">A Just Approach Balancing Rawlsian Leximax Fairness and Utilitarianism.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aies/CihonMK20">
+      <data key="d0">Should Artificial Intelligence Governance be Centralised?: Design Lessons from History.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/ClavellZCSM20">
+      <data key="d0">Auditing Algorithms: On Lessons Learned and the Risks of Data Minimization.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/aies/CortesG20">
+      <data key="d0">An Invitation to System-wide Algorithmic Fairness.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aies/Dabrock20">
+      <data key="d0">How to Put the Data Subject's Sovereignty into Practice. Ethical Considerations and Governance Perspectives.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aies/DasSCRBF20">
+      <data key="d0">Learning Occupational Task-Shares Dynamics for the Future of Work.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/aies/DavoustR20">
+      <data key="d0">Social Contracts for Non-Cooperative Games.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aies/DobbeGM20">
+      <data key="d0">Hard Choices in Artificial Intelligence: Addressing Normative Uncertainty through Sociotechnical Commitments.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/Dubljevic20">
+      <data key="d0">Toward Implementing the Agent-Deed-Consequence Model of Moral Judgment in Autonomous Vehicles.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aies/DulhantyW20">
+      <data key="d0">Investigating the Impact of Inclusion in Face Recognition Training Data on Individual Face Identification.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aies/EmaNF20">
+      <data key="d0">Proposal for Type Classification for Building Trust in Medical Artificial Intelligence Systems.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/ErdelyiE20">
+      <data key="d0">The AI Liability Puzzle and a Fund-Based Work-Around.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aies/FazelpourL20">
+      <data key="d0">Algorithmic Fairness from a Non-ideal Perspective.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aies/FernandesS020">
+      <data key="d0">Adoption Dynamics and Societal Impact of AI Systems in Complex Networks.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/GarrettBF20">
+      <data key="d0">More Than "If Time Allows": The Role of Ethics in AI Education.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/Gurumurthy20">
+      <data key="d0">The AI-development Connection - A View from the South.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aies/HeBL20">
+      <data key="d0">A Geometric Solution to Fair Representations.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/Herington20">
+      <data key="d0">Measuring Fairness in an Unfair World.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aies/HuangWC20">
+      <data key="d0">Towards Just, Fair and Interpretable Methods for Judicial Subset Selection.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/JungSFG20">
+      <data key="d0">Bayesian Sensitivity Analysis for Offline Policy Evaluation.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aies/Kak20">
+      <data key="d0">"The Global South is everywhere, but also always somewhere": National Policy Narratives and AI Justice.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aies/KarpatiNA20">
+      <data key="d0">Ethics of Food Recommender Applications.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/KazimzadeM20">
+      <data key="d0">Biased Priorities, Biased Outcomes: Three Recommendations for Ethics-oriented Data Annotation Practices.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aies/KrafftYKHB20">
+      <data key="d0">Defining AI in Policy versus Practice.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/aies/LakkarajuB20">
+      <data key="d0">"How do I fool you?": Manipulating User Trust via Misleading Black Box Explanations.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aies/Leben20">
+      <data key="d0">Normative Principles for Evaluating Fairness in Machine Learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aies/LuLKD20">
+      <data key="d0">Good Explanation for Algorithmic Transparency.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aies/Maitra20">
+      <data key="d0">Artificial Intelligence and Indigenous Perspectives: Protecting and Empowering Intelligent Human Beings.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aies/MartinhoKC20">
+      <data key="d0">An Empirical Approach to Capture Moral Uncertainty in AI.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/MatthewsNGLBBMM20">
+      <data key="d0">When Trusted Black Boxes Don't Agree: Incentivizing Iterative Improvement and Accountability in Critical Software Systems.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">10</data>
+    </node>
+    <node id="conf/aies/McCraddenMJA20">
+      <data key="d0">When Your Only Tool Is A Hammer: Ethical Limitations of Algorithmic Fairness Solutions in Healthcare Machine Learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aies/McIlwain20">
+      <data key="d0">Computerize the Race Problem?: Why We Must Plan for a Just AI Future.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aies/McKeeP20">
+      <data key="d0">Ethics for AI Writing: The Importance of Rhetorical Context.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aies/MitchellBMDHHGM20">
+      <data key="d0">Diversity and Inclusion Metrics in Subset Selection.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">8</data>
+    </node>
+    <node id="conf/aies/NahianFRH20">
+      <data key="d0">Learning Norms from Stories: A Prior for Value Aligned Agents.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aies/Nanda0SDS20">
+      <data key="d0">Balancing the Tradeoff between Profit and Fairness in Rideshare Platforms during High-Demand Hours.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/aies/Neff20">
+      <data key="d0">From Bad Users and Failed Uses to Responsible Technologies: A Call to Expand the AI Ethics Toolkit.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aies/OKeefeCGFLD20">
+      <data key="d0">The Windfall Clause: Distributing the Benefits of AI for the Common Good.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/aies/Osoba20">
+      <data key="d0">Technocultural Pluralism: A "Clash of Civilizations" in Technology?</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aies/OsobaBY20">
+      <data key="d0">Steps Towards Value-Aligned Systems.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/Pasquale20">
+      <data key="d0">Machines Judging Humans: The Promise and Perils of Formalizing Evaluative Criteria.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aies/PattonFMLMM20">
+      <data key="d0">Contextual Analysis of Social Media: The Promise and Challenge of Eliciting Context in Social Media Posts with Natural Language Processing.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/aies/PengS20">
+      <data key="d0">The Perils of Objectivity: Towards a Normative Framework for Fair Judicial Decision-Making.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aies/PoyiadziSSBF20">
+      <data key="d0">FACE: Feasible and Actionable Counterfactual Explanations.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/aies/PrunklW20">
+      <data key="d0">Beyond Near- and Long-Term: Towards a Clearer Account of Research Priorities in AI Ethics and Society.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aies/Qadri20">
+      <data key="d0">Algorithmized but not Atomized? How Digital Platforms Engender New Forms of Worker Solidarity in Jakarta.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aies/RajiGMBLD20">
+      <data key="d0">Saving Face: Investigating the Ethical Concerns of Facial Recognition Auditing.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/aies/SahaSMDMT20">
+      <data key="d0">Human Comprehension of Fairness in Machine Learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/aies/SaisubramanianG20">
+      <data key="d0">Balancing the Tradeoff Between Clustering Value and Interpretability.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/SchiffBBL20">
+      <data key="d0">What's Next for AI Ethics, Policy, and Governance? A Global Overview.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aies/SharmaHG20">
+      <data key="d0">CERTIFAI: A Common Framework to Provide Explanations and Analyse the Fairness and Robustness of Black-box Models.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/SharmaZABMV20">
+      <data key="d0">Data Augmentation for Discrimination Prevention and Bias Disambiguation.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/aies/ShevlaneD20">
+      <data key="d0">The Offense-Defense Balance of Scientific Knowledge: Does Publishing AI Research Reduce Misuse?</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aies/ShulmanW20">
+      <data key="d0">Meta Decision Trees for Explainable Recommendation Systems.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aies/SlackHJSL20">
+      <data key="d0">Fooling LIME and SHAP: Adversarial Attacks on Post hoc Explanation Methods.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/aies/SmartJHWV20">
+      <data key="d0">Why Reliabilism Is not Enough: Epistemic and Moral Justification in Machine Learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/aies/TuckerAD20">
+      <data key="d0">Social and Governance Implications of Improved Data Efficiency.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/TurnerHT20">
+      <data key="d0">Conservative Agency via Attainable Utility Preservation.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/Wright20">
+      <data key="d0">A Deontic Logic for Programming Rightful Machines.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/aies/ZhangBV20">
+      <data key="d0">Joint Optimization of AI Fairness and Utility: A Human-Centered Approach.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/ZhangD20">
+      <data key="d0">U.S. Public Opinion on the Governance of Artificial Intelligence.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aies/ZhouD20">
+      <data key="d0">Different "Intelligibility" for Different Folks.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/aies/ZhouSH20">
+      <data key="d0">Assessing Post-hoc Explainability of the BKT Algorithm.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/aies/Zuckerd20">
+      <data key="d0">Arbiter: A Domain-Specific Language for Ethical Machine Learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/AbebeBKLRR20">
+      <data key="d0">Roles for computing in social change.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/fat/AhmadTE20">
+      <data key="d0">Fairness, accountability, transparency in AI at scale: lessons from national programs.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/AllhutterB20">
+      <data key="d0">Deconstructing FAT: using memories to collectively explore implicit assumptions, values and context in practices of debiasing and discrimination-awareness.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/AryaBCDHHHLLMMP20">
+      <data key="d0">AI explainability 360: hands-on tutorial.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">20</data>
+    </node>
+    <node id="conf/fat/BakerHD20">
+      <data key="d0">Algorithmically encoded identities: reframing human classification.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/BarabasDRD20">
+      <data key="d0">Studying up: reorienting the study of algorithmic fairness around issues of power.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/fat/BarocasBFNS20">
+      <data key="d0">When not to design, build, or deploy.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/fat/BarocasSR20">
+      <data key="d0">The hidden assumptions behind counterfactual explanations and principal reasons.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/BarryKS20">
+      <data key="d0">Ethics on the ground: from principles to practice.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/BatesCCCHMSSL20">
+      <data key="d0">Integrating FATE/critical data studies into data science curricula: where are we going and how do we get there?</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">9</data>
+    </node>
+    <node id="conf/fat/BaxterSABDKKW20">
+      <data key="d0">Bridging the gap from AI ethics research to practice.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">8</data>
+    </node>
+    <node id="conf/fat/BhattXSWTJGPME20">
+      <data key="d0">Explainable machine learning in deployment.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">10</data>
+    </node>
+    <node id="conf/fat/Bietti20">
+      <data key="d0">From ethics washing to ethics bashing: a view on tech ethics from within moral philosophy.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/fat/Binns20">
+      <data key="d0">On the apparent conflict between individual and group fairness.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/fat/BlackYF20">
+      <data key="d0">FlipTest: fairness testing via optimal transport.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/BogenRA20">
+      <data key="d0">Awareness in practice: tensions in access to sensitive attribute data for antidiscrimination.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/BorradaileBL20">
+      <data key="d0">Whose tweets are surveilled for the police: an audit of a social-media monitoring tool via log files.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/BurkeMS20">
+      <data key="d0">Experimentation with fairness-aware recommendation using librec-auto: hands-on tutorial.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/Castelle20">
+      <data key="d0">The social lives of generative adversarial networks.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/fat/CathLMP20">
+      <data key="d0">Leap of FATE: human rights as a complementary framework for AI policy and practice.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/fat/CelisMV20">
+      <data key="d0">Interventions for ranking in the presence of implicit bias.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/CostonMKC20">
+      <data key="d0">Counterfactual risk assessments, evaluation, and fairness.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/fat/DAmourSABSH20">
+      <data key="d0">Fairness is not static: deeper understanding of long term fairness via simulation studies.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/fat/DeanRR20">
+      <data key="d0">Recommendations and user agency: the reachability of collaboratively-filtered information.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/DonahueK20">
+      <data key="d0">Fairness and utilization in allocating resources with uncertain demand.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/DotanM20">
+      <data key="d0">Value-laden disciplinary shifts in machine learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/ElzaynF20">
+      <data key="d0">The effects of competition and regulation on error inequality in data-driven markets.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/GadeGKMT20">
+      <data key="d0">Explainable AI in industry: practical challenges and lessons learned: implications tutorial.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/fat/GaneshDW20">
+      <data key="d0">Two computer scientists and a cultural scientist get hit by a driver-less car: a method for situating knowledge in the cross-disciplinary study of F-A-T in machine learning: translation tutorial.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/GeigerYYDQTH20">
+      <data key="d0">Garbage in, garbage out?: do machine learning application papers in social computing report where human-labeled training data comes from?</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">7</data>
+    </node>
+    <node id="conf/fat/GivensM20">
+      <data key="d0">Centering disability perspectives in algorithmic fairness, accountability, &amp; transparency.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/GossHST20">
+      <data key="d0">Manifesting the sociotechnical: experimenting with methods for social context and social justice.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/fat/Green20">
+      <data key="d0">The false promise of risk assessments: epistemic reform and the limits of fairness.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/fat/GreenV20">
+      <data key="d0">Algorithmic realism: expanding the boundaries of algorithmic thought.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/Hancox-Li20">
+      <data key="d0">Robustness in machine learning explanations: does it matter?</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/fat/HannaD20">
+      <data key="d0">CtrlZ.AI zine fair: critical perspectives.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/HannaDSS20">
+      <data key="d0">Towards a critical race methodology in algorithmic fairness.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/fat/HarrisonHJRU20">
+      <data key="d0">An empirical study on the perceived fairness of realistic, imperfect machine learning models.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/fat/HuC20">
+      <data key="d0">Fair classification and social welfare.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/HuK20">
+      <data key="d0">What's sex got to do with machine learning?</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/IlventoJ020">
+      <data key="d0">Multi-category fairness in sponsored search auctions.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/JacobsBBDW20">
+      <data key="d0">The meaning and measurement of bias: lessons from natural language processing.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/fat/JoG20">
+      <data key="d0">Lessons from archives: strategies for collecting sociocultural data in machine learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/Kaeser-ChenDSM20">
+      <data key="d0">Positionality-aware machine learning: translation tutorial.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/fat/KallusMZ20">
+      <data key="d0">Assessing algorithmic fairness with unobserved protected class using data combination.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/KaminskiM20">
+      <data key="d0">Multi-layered explanations from algorithmic impact assessments in the GDPR.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/Kang20">
+      <data key="d0">Algorithmic accountability in public administration: the GDPR paradox.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/fat/KatellYDHGTBRK20">
+      <data key="d0">Toward situated interventions for algorithmic equity: lessons from the field.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">9</data>
+    </node>
+    <node id="conf/fat/KimKRY20">
+      <data key="d0">Preference-informed fairness.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/fat/KulynychOTG20">
+      <data key="d0">POTs: protective optimization technologies.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/fat/LiangA20">
+      <data key="d0">Artificial mental phenomena: psychophysics as a framework to detect perception biases in AI models.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/LiuWHKBC20">
+      <data key="d0">The disparate equilibria of algorithmic decision making when individuals invest rationally.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/fat/LucicHR20">
+      <data key="d0">Why does my model fail?: contrastive local explanations for retail forecasting.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/LumBP20">
+      <data key="d0">The impact of overbooking on a pre-trial risk assessment tool.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/Lundgard20">
+      <data key="d0">Measuring justice in machine learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/fat/Malgieri20">
+      <data key="d0">The concept of fairness in the GDPR: a linguistic and contextual interpretation.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/fat/MarcinkowskiKSL20">
+      <data key="d0">Implications of AI (un-)fairness in higher education admissions: the effects of perceived AI (un-)fairness on exit, voice and organizational reputation.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/fat/MardaN20">
+      <data key="d0">Data in New Delhi's predictive policing system.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/Moore20">
+      <data key="d0">Towards a more representative politics in the ethics of computer science.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/fat/MothilalST20">
+      <data key="d0">Explaining machine learning classifiers through diverse counterfactual explanations.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/MustafarajLD20">
+      <data key="d0">The case for voter-centered audits of search engines during political elections.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/NasrT20">
+      <data key="d0">Bidding strategies with gender nondiscrimination constraints for online ad auctions.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/Noriega-Campero20">
+      <data key="d0">Algorithmic targeting of social policies: fairness, accuracy, and distributed governance.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/fat/OswaldP20">
+      <data key="d0">Can an algorithmic system be a 'friend' to a police officer's discretion?: ACM FAT 2020 translation tutorial.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/PaniguttiPP20">
+      <data key="d0">Doctor XAI: an ontology-based approach to black-box sequential data classification explanations.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/Papakyriakopoulos20">
+      <data key="d0">Bias in word embeddings.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/fat/PritchardSMBM20">
+      <data key="d0">Burn, dream and reboot!: speculating backwards for the missing archive on non-coercive computing.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/fat/PujolMKHMM20">
+      <data key="d0">Fair decision making using privacy-protected data.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/fat/RaghavanBKL20">
+      <data key="d0">Mitigating bias in algorithmic hiring: evaluating claims and practices.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/fat/RajiSWMGHSTB20">
+      <data key="d0">Closing the AI accountability gap: defining an end-to-end framework for internal algorithmic auditing.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">9</data>
+    </node>
+    <node id="conf/fat/RakovaCY20">
+      <data key="d0">Assessing the intersection of organizational structure and FAT* efforts within industry: implications tutorial.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/RibeiroO0AM20">
+      <data key="d0">Auditing radicalization pathways on YouTube.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/fat/RodolfaSHMLG20">
+      <data key="d0">Case study: predictive fairness to reduce misdemeanor recidivism through social service interventions.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/fat/RoldanVM20">
+      <data key="d0">Dirichlet uncertainty wrappers for actionable algorithm accuracy accountability and auditability.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/Sanchez-Monedero20">
+      <data key="d0">What does it mean to 'solve' the problem of discrimination in hiring?: social, technical and legal perspectives from the UK on automated hiring systems.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/SassamanLIN20">
+      <data key="d0">Creating community-based tech policy: case studies, lessons learned, and what technologists and communities can do together.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/fat/SendakEGFRNBBO20">
+      <data key="d0">"The human body is a black box": supporting clinical decision-making with deep learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">9</data>
+    </node>
+    <node id="conf/fat/SinghA20">
+      <data key="d0">Model agnostic interpretability of rankers via intent modelling.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/SlackFG20">
+      <data key="d0">Fairness warnings and fair-MAML: learning fairly with minimal data.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/SokolF20">
+      <data key="d0">Explainability fact sheets: a framework for systematic assessment of explainable approaches.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/SweeneyN20">
+      <data key="d0">Reducing sentiment polarity for demographic attributes in word embeddings using adversarial learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/SzymielewiczBHF20">
+      <data key="d0">Where do algorithmic accountability and explainability frameworks take us in the real world?: from theory to practice.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/fat/Terzis20">
+      <data key="d0">Onward for the freedom of others: marching beyond the AI ethics.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/fat/ToreiniACEZM20">
+      <data key="d0">The relationship between trust in AI and trustworthy machine learning technologies.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/fat/Venkatasubramanian20">
+      <data key="d0">The philosophical basis of algorithmic recourse.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/WagnerRSCS20">
+      <data key="d0">Regulating transparency?: Facebook, Twitter and the german network enforcement act.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/fat/WanGJPLKL20">
+      <data key="d0">Lost in translation: an interactive workshop mapping interdisciplinary translations for epistemic justice.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">7</data>
+    </node>
+    <node id="conf/fat/WashingtonK20">
+      <data key="d0">Whose side are ethics codes on?: power, responsibility and the social good.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/WexlerPRBZ20">
+      <data key="d0">Probing ML models for fairness with the what-if tool and SHAP: hands-on tutorial.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/fat/Wieringa20">
+      <data key="d0">What to account for when accounting for algorithms: a systematic literature review on algorithmic accountability.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/fat/WilliamsK20">
+      <data key="d0">Hardwiring discriminatory police practices: the implications of data-driven technological policing on minority (ethnic and religious) people and communities.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/fat/YangQ0DR20">
+      <data key="d0">Towards fairer datasets: filtering and balancing the distribution of the people subtree in the ImageNet hierarchy.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/fat/ZhangLB20">
+      <data key="d0">Effect of confidence and explanation on accuracy and trust calibration in AI-assisted decision making.</data>
+      <data key="d1">2020</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/iclr/0001IP20">
+      <data key="d0">Finding and Visualizing Weaknesses of Deep Reinforcement Learning Agents.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/iclr/0002CI20">
+      <data key="d0">On the "steerability" of generative adversarial networks.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/iclr/BaharloueiNBR20">
+      <data key="d0">Rényi Fair Inference.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/iclr/BreierO20">
+      <data key="d0">Analysis of Video Feature Learning in Two-Stream CNNs on the Example of Zebrafish Swim Bout Classification.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/iclr/DvijothamHBKQGX20">
+      <data key="d0">A Framework for robustness Certification of Smoothed Classifiers using F-Divergences.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">9</data>
+    </node>
+    <node id="conf/iclr/InkawhichLCC20">
+      <data key="d0">Transferable Perturbations of Deep Feature Distributions.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/iclr/KoloskovaLSJ20">
+      <data key="d0">Decentralized Deep Learning with Arbitrary Communication Compression.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/iclr/LuK20">
+      <data key="d0">Neural Network Branching for Neural Network Verification.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/iclr/Meinke020">
+      <data key="d0">Towards neural networks that provably know when they don't know.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/iclr/SerraAGSNL20">
+      <data key="d0">Input Complexity and Out-of-distribution Detection with Likelihood-based Generative Models.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/iclr/SinglaPCB20">
+      <data key="d0">Explanation by Progressive Exaggeration.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/iclr/Song0L0H20">
+      <data key="d0">Robust Local Features for Improving the Generalization of Adversarial Training.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/iclr/SongS20">
+      <data key="d0">Overlearning Reveals Sensitive Attributes.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/iclr/TadrosKRB20">
+      <data key="d0">Biologically inspired sleep algorithm for increased generalization and adversarial robustness in deep neural networks.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/iclr/TsangCLFZL20">
+      <data key="d0">Feature Interaction Interpretability: A Case for Explaining Ad-Recommendation Systems via Neural Interaction Detection.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/iclr/WelblHSGDSK20">
+      <data key="d0">Towards Verified Robustness under Text Deletion Interventions.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">7</data>
+    </node>
+    <node id="conf/iclr/XieY20">
+      <data key="d0">Intriguing Properties of Adversarial Training at Scale.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/iclr/YurochkinBS20">
+      <data key="d0">Training individually fair ML models with sensitive subspace robustness.</data>
+      <data key="d1">2020</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/icml/AndersPDMK20">
+      <data key="d0">Fairwashing explanations with off-manifold detergent.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/icml/ArdywibowoBGWQ20">
+      <data key="d0">NADS: Neural Architecture Distribution Search for Uncertainty Awareness.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/icml/AsimDLAH20">
+      <data key="d0">Invertible generative models for inverse problems: mitigating representation error and dataset bias.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/icml/BargalZPZMSS20">
+      <data key="d0">Beyond the Visual Analysis of Deep Model Saliency.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">7</data>
+    </node>
+    <node id="conf/icml/BasuYF20">
+      <data key="d0">On Second-Order Group Influence Functions for Black-Box Predictions.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/icml/Boopathy0ZLCCD20">
+      <data key="d0">Proper Network Interpretability Helps Adversarial Robustness in Classification.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">7</data>
+    </node>
+    <node id="conf/icml/BrasSBZPSC20">
+      <data key="d0">Adversarial Filters of Dataset Biases.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">7</data>
+    </node>
+    <node id="conf/icml/BrownCSN20">
+      <data key="d0">Safe Imitation Learning via Fast Bayesian Reward Inference from Preferences.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/icml/BrubachCDKST20">
+      <data key="d0">A Pairwise Fair and Community-preserving Approach to k-Center Clustering.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/icml/BuylB20">
+      <data key="d0">DeBayes: a Bayesian Method for Debiasing Network Embeddings.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/icml/CelisKV20">
+      <data key="d0">Data preprocessing to mitigate bias: A maximum entropy based approach.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/icml/ChalasaniC00J20">
+      <data key="d0">Concise Explanations of Neural Networks using Adversarial Training.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/icml/ChangZYJ20">
+      <data key="d0">Invariant Rationalization.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/icml/ChenG0LC020">
+      <data key="d0">Graph Optimal Transport for Cross-Domain Alignment.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/icml/DinuHPDBBAH20">
+      <data key="d0">XAI and Strategy Extraction via Reward Redistribution.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">8</data>
+    </node>
+    <node id="conf/icml/DuttaWYC0V20">
+      <data key="d0">Is There a Trade-Off Between Fairness and Accuracy? A Perspective Using Mismatched Hypothesis Testing.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/icml/GottesmanF0PCBD20">
+      <data key="d0">Interpretable Off-Policy Evaluation in Reinforcement Learning by Highlighting Influential Transitions.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">7</data>
+    </node>
+    <node id="conf/icml/GuoGHM20">
+      <data key="d0">Certified Data Removal from Machine Learning Models.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/icml/GuptaLMMNZ20">
+      <data key="d0">Multidimensional Shape Constraints.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/icml/GuuLTPC20">
+      <data key="d0">Retrieval Augmented Language Model Pre-Training.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/icml/HackerP20">
+      <data key="d0">Varieties of AI Explanations Under the Law. From the GDPR to the AIA, and Beyond.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/icml/HoangLP20">
+      <data key="d0">Parameterized Rate-Distortion Stochastic Encoder.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/icml/HolzingerGFMMS20">
+      <data key="d0">xxAI - Beyond Explainable Artificial Intelligence.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/icml/KimCT20">
+      <data key="d0">FACT: A Diagnostic for Group Fairness Trade-offs.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/icml/KumarVSF20">
+      <data key="d0">Problems with Shapley-value-based explanations as feature importance measures.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/icml/MahabadiV20">
+      <data key="d0">Individual Fairness for k-Clustering.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/icml/MartinezBS20">
+      <data key="d0">Minimax Pareto Fairness: A Multi Objective Perspective.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/icml/MoonKSH20">
+      <data key="d0">Confidence-Aware Learning for Deep Neural Networks.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/icml/MoshkovitzDRF20">
+      <data key="d0">Explainable k-Means and k-Medians Clustering.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/icml/MozannarOS20">
+      <data key="d0">Fair Learning with Private Demographic Data.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/icml/MukherjeeYBS20">
+      <data key="d0">Two Simple Ways to Learn Individual Fairness Metrics from Data.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/icml/NagarajanBP20">
+      <data key="d0">From Chaos to Order: Symmetry and Conservation Laws in Game Dynamics.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/icml/QuinnNR0V20">
+      <data key="d0">DeepCoDA: personalized interpretability for compositional health data.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/icml/RafiqueWLS20">
+      <data key="d0">Transparency Promotion with Model-Agnostic Linear Competitors.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/icml/ReddyDLLL20">
+      <data key="d0">Learning Human Objectives by Evaluating Hypothetical Behavior.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/icml/RendsburgHL20">
+      <data key="d0">NetGAN without GAN: From Random Walks to Low-Rank Approximations.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/icml/RohLWS20">
+      <data key="d0">FR-Train: A Mutual Information-Based Approach to Fair and Robust Training.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/icml/SaadatpanahSG20">
+      <data key="d0">Adversarial Attacks on Copyright Detection Systems.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/icml/SabatoY20">
+      <data key="d0">Bounding the fairness and accuracy of classifiers from population statistics.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/icml/SahaSMDMT20">
+      <data key="d0">Measuring Non-Expert Comprehension of Machine Learning Fairness Metrics.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/icml/SastryO20">
+      <data key="d0">Detecting Out-of-Distribution Examples with Gram Matrices.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/icml/ShavitEA20">
+      <data key="d0">Causal Strategic Linear Regression.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/icml/ShiZDZMW20">
+      <data key="d0">Informative Dropout for Robust Representation Learning: A Shape-bias Perspective.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/icml/ShiZM020">
+      <data key="d0">Dispersed Exponential Family Mixture VAEs for Interpretable Text Generation.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/icml/SiddiqueWZ20">
+      <data key="d0">Learning Fair Policies in Multi-Objective (Deep) Reinforcement Learning with Average and Discounted Rewards.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/icml/SinghHY20">
+      <data key="d0">Interpreting and Improving Deep-Learning Models with Reality Checks.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/icml/SuJGC20">
+      <data key="d0">Task Understanding from Confusing Multi-task Data.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/icml/VidalS20">
+      <data key="d0">Born-Again Tree Ensembles.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/icml/WachiS20">
+      <data key="d0">Safe Reinforcement Learning in Constrained Markov Decision Processes.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/icml/ZhouCH20">
+      <data key="d0">Towards Explainability for AI Fairness.</data>
+      <data key="d1">2020</data>
+      <data key="d2">icml</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/0002C0G20">
+      <data key="d0">Trade-offs and Guarantees of Adversarial Representation Learning for Information Obfuscation.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/AdebayoMLK20">
+      <data key="d0">Debugging Tests for Model Explanations.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/AlsentzerFLZ20">
+      <data key="d0">Subgraph Neural Networks.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/AminiSSR20">
+      <data key="d0">Deep Evidential Regression.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/ArdizzoneMRK20">
+      <data key="d0">Training Normalizing Flows with the Information Bottleneck for Competitive Generative Classification.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/BarbalauCIP20">
+      <data key="d0">Black-Box Ripper: Copying black-box models using generative evolutionary algorithms.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/BarceloM0S20">
+      <data key="d0">Model Interpretability through the lens of Computational Complexity.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/BassSSTSR20">
+      <data key="d0">ICAM: Interpretable Classification via Disentangled Representations and Feature Attribution Mapping.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/nips/BechavodJW20">
+      <data key="d0">Metric-Free Individual Fairness in Online Learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/BerrettB20">
+      <data key="d0">Locally private non-asymptotic testing of discrete distributions is faster using interactive mechanisms.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/nips/BitterwolfM020">
+      <data key="d0">Certifiably Adversarially Robust Detection of Out-of-Distribution Data.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/Canonne0MUZ20">
+      <data key="d0">Private Identity Testing for High-Dimensional Distributions.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/nips/ChandakJTWT20">
+      <data key="d0">Towards Safe Policy Improvement for Non-Stationary MDPs.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/nips/CharpentierZG20">
+      <data key="d0">Posterior Network: Uncertainty Estimation without OOD Samples via Density-Based Pseudo-Counts.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/ChzhenDHOP20">
+      <data key="d0">Fair regression with Wasserstein barycenters.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/nips/CollinsMS20">
+      <data key="d0">Task-Robust Model-Agnostic Meta-Learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/CostonKC20">
+      <data key="d0">Counterfactual Predictions under Runtime Confounding.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/CovertLL20">
+      <data key="d0">Understanding Global Feature Contributions With Additive Importance Measures.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/CranmerSBXCSH20">
+      <data key="d0">Discovering Symbolic Models from Deep Learning with Inductive Biases.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">7</data>
+    </node>
+    <node id="conf/nips/DinhH20">
+      <data key="d0">Consistent feature selection for analytic deep neural networks.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/nips/DuTKPAD20">
+      <data key="d0">AvE: Assistance via Empowerment.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/nips/EstermannMY20">
+      <data key="d0">Robust Disentanglement of a Few Factors at a Time.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/FryeRF20">
+      <data key="d0">Asymmetric Shapley values: incorporating causal knowledge into model-agnostic explainability.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/Gadiraju020">
+      <data key="d0">What Can Crowd Computing Do for the Next Generation of AI Systems?</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/nips/HalabiMNTT20">
+      <data key="d0">Fairness in Streaming Submodular Maximization: Algorithms and Hardness.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/nips/HiranandaniNK20">
+      <data key="d0">Fair Performance Metric Elicitation.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/Huang0020">
+      <data key="d0">Self-Adaptive Training: beyond Empirical Risk Minimization.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/IsmailGBF20">
+      <data key="d0">Benchmarking Deep Learning Interpretability in Time Series Predictions.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/JeongK20">
+      <data key="d0">OOD-MAML: Meta-Learning for Few-Shot Out-of-Distribution Detection and Classification.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/nips/JiSS20">
+      <data key="d0">Can I Trust My Fairness Metric? Assessing Fairness with Unlabeled Data and Bayesian Inference.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/KamalarubanHHRS20">
+      <data key="d0">Robust Reinforcement Learning via Adversarial training with Langevin Dynamics.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/nips/KimKK20">
+      <data key="d0">Learning Loss for Test-Time Augmentation.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/KirichenkoIW20">
+      <data key="d0">Why Normalizing Flows Fail to Detect Out-of-Distribution Data.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/KrishnanT20">
+      <data key="d0">Improving model calibration with accuracy versus uncertainty optimization.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/nips/LainaFV20">
+      <data key="d0">Quantifying Learnability and Describability of Visual Concepts Emerging in Representation Learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/LiuHZ020">
+      <data key="d0">Certified Monotonic Neural Networks.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/LiuLPTBL20">
+      <data key="d0">Simple and Principled Uncertainty Estimation with Deterministic Deep Learning via Distance Awareness.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/nips/LiuWOL20">
+      <data key="d0">Energy-based Out-of-distribution Detection.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/MehrtashAGKWW20">
+      <data key="d0">PEP: Parameter Ensembling by Perturbation.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/nips/MeronenIS20">
+      <data key="d0">Stationary Activations for Uncertainty Calibration in Deep Learning.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/MoradipariTA20">
+      <data key="d0">Stage-wise Conservative Linear Bandits.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/MuA20">
+      <data key="d0">Compositional Explanations of Neurons.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/nips/NandyHL20">
+      <data key="d0">Towards Maximizing the Representation Gap between In-Domain &amp; Out-of-Distribution Examples.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/Ortiz-JimenezMM20">
+      <data key="d0">Hold me tight! Influence of discriminative features on deep network boundaries.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/ParkYHY20">
+      <data key="d0">Attribution Preservation in Network Compression for Reliable Network Interpretation.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/PedapatiBSD20">
+      <data key="d0">Learning Global Transparent Models consistent with Local Contrastive Explanations.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/PlumbACPXT20">
+      <data key="d0">Regularizing Black-box Models for Improved Interpretability.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/nips/RamamurthyVZD20">
+      <data key="d0">Model Agnostic Multilevel Explanations.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/RawalL20">
+      <data key="d0">Beyond Individualized Recourse: Interpretable and Interactive Summaries of Actionable Recourses.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/nips/RomanoBC20">
+      <data key="d0">Achieving Equalized Odds by Resampling Sensitive Attributes.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/RuossBFV20">
+      <data key="d0">Learning Certified Individually Fair Representations.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/SavaniWG20">
+      <data key="d0">Intra-Processing Methods for Debiasing Neural Networks.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/SchirrmeisterZB20">
+      <data key="d0">Understanding Anomaly Detection with Deep Invertible Networks through Hierarchies of Distributions and Features.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/SchneiderRE0BB20">
+      <data key="d0">Improving robustness against common corruptions by covariate shift adaptation.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/nips/ShabatCM20">
+      <data key="d0">Sample Complexity of Uniform Convergence for Multicalibration.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/SinhaOTD20">
+      <data key="d0">Neural Bridge Sampling for Evaluating Safety-Critical Autonomous Systems.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/StiennonO0ZLVRA20">
+      <data key="d0">Learning to summarize with human feedback.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">9</data>
+    </node>
+    <node id="conf/nips/TeneyAKSKH20">
+      <data key="d0">On the Value of Out-of-Distribution Testing: An Example of Goodhart's Law.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/nips/TonekaboniJCDG20">
+      <data key="d0">What went wrong and when? Instance-wise feature importance for time-series black-box models.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/nips/TsangR020">
+      <data key="d0">How does This Interaction Affect Me? Interpretable Attribution for Feature Interactions.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/TsengSK20">
+      <data key="d0">Fourier-transform-based attribution priors improve the interpretability and stability of deep learning models for genomics.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/TurchettaKS0A20">
+      <data key="d0">Safe Reinforcement Learning via Curriculum Induction.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/nips/UlmerMC20">
+      <data key="d0">Trust Issues: Uncertainty Estimation Does Not Enable Reliable OOD Detection On Medical Tabular Data.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/VigGBQNSS20">
+      <data key="d0">Investigating Gender Bias in Language Models Using Causal Mediation Analysis.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">7</data>
+    </node>
+    <node id="conf/nips/WLCCS20">
+      <data key="d0">Expert-Supervised Reinforcement Learning for Offline Policy Learning and Evaluation.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/nips/WangCGH0W20">
+      <data key="d0">Once-for-All Adversarial Training: In-Situ Tradeoff between Robustness and Accuracy for Free.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/nips/WangGNCGJ20">
+      <data key="d0">Robust Optimization for Fairness with Noisy Protected Groups.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/nips/WangKSF20">
+      <data key="d0">Improving Generalization in Reinforcement Learning with Mixture Regularization.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/nips/XiaoYA20">
+      <data key="d0">Likelihood Regret: An Out-of-Distribution Detection Score For Variational Auto-encoder.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/nips/YangKYGKGRM20">
+      <data key="d0">Boundary thickness and robustness in learning models.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">8</data>
+    </node>
+    <node id="conf/nips/YehKALPR20">
+      <data key="d0">On Completeness-aware Concept-Based Explanations in Deep Neural Networks.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">6</data>
+    </node>
+    <node id="conf/nips/ZhangTLLK0020">
+      <data key="d0">How do fair decisions fare in long-term qualification?</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">7</data>
+    </node>
+    <node id="conf/nips/Zhao0HC20">
+      <data key="d0">Uncertainty Aware Semi-Supervised Learning on Graph Data.</data>
+      <data key="d1">2020</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aaai/BangXL0X21">
+      <data key="d0">Explaining A Black-box By Using A Deep Variational Information Bottleneck Approach.</data>
+      <data key="d1">2021</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="2022.acl-long.481">
+      <data key="d0">A Rationale-Centric Framework for Human-in-the-loop Machine Learning</data>
+      <data key="d1">2022</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="2021.emnlp-main.411">
+      <data key="d0">OSCaR: Orthogonal Subspace Correction and Rectification of Biases in Word Embeddings</data>
+      <data key="d1">2021</data>
+      <data key="d2">acl</data>
+      <data key="d3">shipped</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="conf/aies/ShokriSZ21">
+      <data key="d0">On the Privacy Risks of Model Explanations.</data>
+      <data key="d1">2021</data>
+      <data key="d2">aies</data>
+      <data key="d3">shipped</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="conf/fat/Jacobs21">
+      <data key="d0">Measurement and Fairness.</data>
+      <data key="d1">2021</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="conf/iclr/YurochkinS21">
+      <data key="d0">SenSeI: Sensitive Set Invariance for Enforcing Individual Fairness.</data>
+      <data key="d1">2021</data>
+      <data key="d2">iclr</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="conf/nips/HaSLUY21">
+      <data key="d0">Adaptive wavelet distillation from neural networks through interpretations.</data>
+      <data key="d1">2021</data>
+      <data key="d2">neurips</data>
+      <data key="d3">shipped</data>
+      <data key="d4">5</data>
+    </node>
+    <node id="conf/aaai/Che0LGZXB21">
+      <data key="d0">Deep Verifier Networks: Verification of Deep Discriminative Models with Deep Generative Models.</data>
+      <data key="d1">2021</data>
+      <data key="d2">aaai</data>
+      <data key="d3">shipped</data>
+      <data key="d4">7</data>
+    </node>
+    <node id="conf/fat/KasyA21">
+      <data key="d0">Fairness, Equality, and Power in Algorithmic Decision-Making.</data>
+      <data key="d1">2021</data>
+      <data key="d2">fat</data>
+      <data key="d3">shipped</data>
+      <data key="d4">2</data>
+    </node>
+    <edge source="conf/aaai/ChiappaJSPJA20" target="conf/aaai/NarasimhanCGW20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/aaai/MohseniPSW20" target="conf/aaai/MohseniPYW20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.acl-main.386" target="2020.acl-main.432">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.acl-main.409" target="2020.acl-main.432">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.acl-main.491" target="conf/aaai/BangXL0X21">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.acl-main.494" target="conf/aaai/ChenJ20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.acl-main.619" target="2020.acl-main.418">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.alw-1.21" target="2020.alw-1.22">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.alw-1.21" target="2020.alw-1.7">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.alw-1.21" target="2020.socialnlp-1.2">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.alw-1.22" target="2020.alw-1.21">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.alw-1.22" target="2020.alw-1.7">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.alw-1.7" target="2020.alw-1.21">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.alw-1.7" target="2020.trac-1.22">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.blackboxnlp-1.10" target="2020.acl-main.386">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.blackboxnlp-1.14" target="2020.acl-main.386">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.blackboxnlp-1.14" target="2020.acl-main.387">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.blackboxnlp-1.14" target="2020.acl-main.432">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.blackboxnlp-1.14" target="2020.repl4nlp-1.17">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.blackboxnlp-1.32" target="2020.emnlp-demos.15">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.coling-main.350" target="2020.acl-main.418">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.coling-main.350" target="2020.acl-main.619">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.coling-main.350" target="2020.acl-main.690">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.coling-main.350" target="2020.lrec-1.813">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.coling-main.390" target="2020.emnlp-main.23">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.coling-main.390" target="2020.emnlp-main.64">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.coling-main.390" target="2020.emnlp-main.656">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.conll-1.17" target="2020.acl-main.431">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.conll-1.48" target="2020.acl-main.770">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.conll-1.48" target="2020.emnlp-main.613">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.conll-1.48" target="2020.lrec-1.846">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.conll-1.48" target="conf/icml/BrasSBZPSC20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-demos.15" target="2020.acl-main.442">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-demos.15" target="2020.acl-tutorials.1">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-demos.15" target="conf/fat/MothilalST20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.154" target="2020.acl-main.265">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.154" target="2020.acl-main.488">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.154" target="2020.emnlp-main.23">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.154" target="2020.findings-emnlp.7">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.155" target="2020.acl-main.260">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.155" target="2020.acl-main.265">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.199" target="conf/fat/JoG20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.199" target="conf/fat/Papakyriakopoulos20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.209" target="2022.acl-long.481">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.23" target="2020.acl-main.265">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.23" target="2020.acl-main.418">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.23" target="2020.acl-main.484">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.23" target="2020.coling-main.390">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.23" target="2020.emnlp-main.154">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.23" target="2020.emnlp-main.656">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.24" target="2020.acl-main.244">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.263" target="2020.acl-main.386">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.347" target="2020.acl-main.386">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.347" target="conf/aaai/BangXL0X21">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.347" target="conf/nips/PlumbACPXT20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.613" target="2020.acl-main.769">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.613" target="2020.acl-main.770">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.613" target="conf/icml/BrasSBZPSC20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.613" target="conf/nips/TeneyAKSKH20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.64" target="2020.coling-main.390">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.64" target="2020.emnlp-main.23">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.64" target="2020.emnlp-main.656">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.656" target="2020.acl-main.265">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.656" target="2020.acl-main.418">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.656" target="2020.acl-main.484">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.656" target="2020.acl-main.488">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.656" target="2020.coling-main.390">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.656" target="2020.emnlp-main.154">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.656" target="2020.emnlp-main.23">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.746" target="2020.acl-main.244">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.emnlp-main.746" target="conf/icml/BrasSBZPSC20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.findings-emnlp.253" target="2020.acl-main.386">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.findings-emnlp.253" target="2020.acl-main.409">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.findings-emnlp.311" target="2020.acl-main.260">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.findings-emnlp.311" target="2021.emnlp-main.411">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.findings-emnlp.311" target="conf/aaai/DevLPS20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.findings-emnlp.353" target="2020.acl-main.409">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.findings-emnlp.7" target="conf/aaai/ChiappaJSPJA20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.gebnlp-1.4" target="2020.acl-main.418">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.gebnlp-1.4" target="2020.acl-main.690">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.gebnlp-1.4" target="2020.winlp-1.25">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.gebnlp-1.4" target="2020.wmt-1.73">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.gebnlp-1.6" target="2020.acl-main.484">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.gebnlp-1.6" target="2020.acl-main.488">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.nlposs-1.5" target="conf/aaai/YangF20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.repl4nlp-1.17" target="2020.acl-main.432">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.sustainlp-1.6" target="2020.acl-main.386">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.sustainlp-1.6" target="2020.acl-main.575">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.wanlp-1.17" target="conf/aaai/LauscherGPV20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="2020.wmt-1.73" target="2020.acl-main.690">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/aies/TuckerAD20" target="conf/aies/ShevlaneD20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/AbebeBKLRR20" target="conf/fat/RaghavanBKL20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/BarocasSR20" target="conf/fat/MothilalST20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/BarocasSR20" target="conf/fat/Venkatasubramanian20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/BhattXSWTJGPME20" target="conf/aaai/HarderBP20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/BhattXSWTJGPME20" target="conf/aies/SharmaHG20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/BhattXSWTJGPME20" target="conf/aies/ShokriSZ21">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/CelisMV20" target="conf/aaai/NarasimhanCGW20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/GeigerYYDQTH20" target="conf/fat/Jacobs21">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/HannaDSS20" target="conf/fat/Jacobs21">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/KallusMZ20" target="conf/fat/BogenRA20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/KatellYDHGTBRK20" target="conf/aies/KrafftYKHB20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/KimKRY20" target="conf/fat/IlventoJ020">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/KulynychOTG20" target="conf/icml/SaadatpanahSG20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/Lundgard20" target="2020.acl-main.442">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/Lundgard20" target="conf/aies/FazelpourL20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/Lundgard20" target="conf/fat/DonahueK20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/RaghavanBKL20" target="conf/fat/Sanchez-Monedero20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/Sanchez-Monedero20" target="conf/fat/RaghavanBKL20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/fat/SokolF20" target="conf/aies/PoyiadziSSBF20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/BrasSBZPSC20" target="2020.acl-main.769">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/BrubachCDKST20" target="conf/icml/MahabadiV20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/ChangZYJ20" target="2020.acl-main.769">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/KumarVSF20" target="conf/aies/SlackHJSL20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/KumarVSF20" target="conf/fat/BarocasSR20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/KumarVSF20" target="conf/fat/BhattXSWTJGPME20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/KumarVSF20" target="conf/fat/Venkatasubramanian20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/KumarVSF20" target="conf/nips/FryeRF20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/MahabadiV20" target="conf/iclr/BaharloueiNBR20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/MoshkovitzDRF20" target="conf/icml/MahabadiV20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/MozannarOS20" target="conf/fat/KallusMZ20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/MozannarOS20" target="conf/nips/WangGNCGJ20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/MukherjeeYBS20" target="conf/iclr/YurochkinBS20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/MukherjeeYBS20" target="conf/iclr/YurochkinS21">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/RohLWS20" target="conf/aaai/KhademiH20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/ShavitEA20" target="conf/fat/DAmourSABSH20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/ShavitEA20" target="conf/fat/LiuWHKBC20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/ShavitEA20" target="conf/fat/Venkatasubramanian20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/icml/SinghHY20" target="conf/nips/HaSLUY21">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/AdebayoMLK20" target="conf/aaai/TomsettHCGP20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/AdebayoMLK20" target="conf/aies/LakkarajuB20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/AdebayoMLK20" target="conf/aies/SlackHJSL20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/AdebayoMLK20" target="conf/fat/BhattXSWTJGPME20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/CharpentierZG20" target="conf/nips/KirichenkoIW20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/ChzhenDHOP20" target="conf/aaai/ChiappaJSPJA20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/CostonKC20" target="conf/fat/CostonMKC20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/HiranandaniNK20" target="conf/aies/ZhangBV20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/HiranandaniNK20" target="conf/fat/Binns20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/HiranandaniNK20" target="conf/icml/MukherjeeYBS20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/HiranandaniNK20" target="conf/nips/WangGNCGJ20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/KirichenkoIW20" target="conf/iclr/SerraAGSNL20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/KirichenkoIW20" target="conf/nips/SchirrmeisterZB20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/LiuLPTBL20" target="conf/iclr/Meinke020">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/LiuWOL20" target="conf/aaai/MohseniPYW20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/LiuWOL20" target="conf/iclr/SerraAGSNL20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/NandyHL20" target="conf/iclr/Meinke020">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/PlumbACPXT20" target="conf/aaai/TomsettHCGP20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/PlumbACPXT20" target="conf/aies/LakkarajuB20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/RamamurthyVZD20" target="2020.acl-main.386">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/RamamurthyVZD20" target="conf/aies/SlackHJSL20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/RamamurthyVZD20" target="conf/fat/BhattXSWTJGPME20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/RamamurthyVZD20" target="conf/fat/KaminskiM20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/RuossBFV20" target="conf/iclr/YurochkinBS20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/RuossBFV20" target="conf/icml/MahabadiV20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/RuossBFV20" target="conf/icml/MukherjeeYBS20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/SavaniWG20" target="2020.acl-main.488">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/SavaniWG20" target="conf/aies/RajiGMBLD20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/SchirrmeisterZB20" target="conf/aaai/Che0LGZXB21">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/SchirrmeisterZB20" target="conf/iclr/SerraAGSNL20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/SchirrmeisterZB20" target="conf/nips/KirichenkoIW20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/ShabatCM20" target="conf/nips/BechavodJW20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/TsangR020" target="conf/iclr/TsangCLFZL20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/UlmerMC20" target="conf/nips/KirichenkoIW20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/UlmerMC20" target="conf/nips/XiaoYA20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/WangGNCGJ20" target="conf/aaai/NarasimhanCGW20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/WangGNCGJ20" target="conf/fat/AbebeBKLRR20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/WangGNCGJ20" target="conf/fat/HannaDSS20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/WangGNCGJ20" target="conf/fat/Jacobs21">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/WangGNCGJ20" target="conf/fat/KallusMZ20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/WangGNCGJ20" target="conf/fat/KasyA21">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/WangGNCGJ20" target="conf/icml/MozannarOS20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/XiaoYA20" target="conf/iclr/SerraAGSNL20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/YehKALPR20" target="conf/aies/PoyiadziSSBF20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/ZhangTLLK0020" target="conf/fat/DAmourSABSH20">
+      <data key="d5">2020</data>
+    </edge>
+    <edge source="conf/nips/ZhangTLLK0020" target="conf/fat/LiuWHKBC20">
+      <data key="d5">2020</data>
+    </edge>
+  </graph>
+</graphml>
