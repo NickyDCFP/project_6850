@@ -1,0 +1,516 @@
+entity_type,action,name,target,note
+constructs,merge,Model interpretability,Interpretability,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Gender bias in language,Gender bias,duplicate group
+constructs,merge,Model Fairness,Fairness,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,AI Fairness,Fairness,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Algorithmic Fairness,Fairness,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Model Robustness,Robustness,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,System Robustness,Robustness,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Model Generalization,Generalization,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Model Trustworthiness,Trustworthiness,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,System trustworthiness,Trustworthiness,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Model Transparency,Transparency,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,System Transparency,Transparency,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,AI Transparency,Transparency,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Model Safety,Safety,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,System safety,Safety,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Model reliability,Reliability,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,System Reliability,Reliability,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Model Utility,Utility,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Model Calibration,Calibration,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,AI Accountability,Accountability,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Model Faithfulness,Faithfulness,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Model bias,Bias,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Bias in language models,Bias,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Model alignment,Alignment,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,AI Alignment,Alignment,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,LLM Alignment,Alignment,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Trust in AI,Trust,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Trust in AI Systems,Trust,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Model Uncertainty,Uncertainty,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Model accuracy,Accuracy,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Spurious correlations,Spurious correlation,duplicate group
+constructs,merge,Model overconfidence,Overconfidence,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,AI Adaptability,Adaptability,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Model utility preservation,Utility preservation,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Model efficiency,Efficiency,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,AI Governance,Governance,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Fairness in representations,Fairness of representations,duplicate group
+constructs,merge,Model performance stability,Performance Stability,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Reward Generalization,Reward model generalization,duplicate group
+constructs,merge,Model security,Security,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Model sparsity,Sparsity,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+constructs,merge,Robustness to adversarial attacks,Adversarial robustness,duplicate group
+constructs,merge,Robustness to adversarial inputs,Adversarial robustness,duplicate group
+constructs,merge,Robustness to adversarial perturbations,Adversarial robustness,duplicate group
+constructs,merge,Robustness to adversarial examples,Adversarial robustness,duplicate group
+constructs,merge,Robustness against adversarial attacks,Adversarial robustness,duplicate group
+constructs,merge,Robustness to adversarial manipulation,Adversarial robustness,duplicate group
+constructs,merge,Robustness to out-of-distribution inputs,Out-of-distribution robustness,duplicate group
+constructs,merge,Robustness to out-of-distribution data,Out-of-distribution robustness,duplicate group
+constructs,merge,Reasoning abilities,Reasoning ability,duplicate group
+constructs,merge,Reasoning capabilities,Reasoning ability,duplicate group
+constructs,merge,General reasoning capabilities,Reasoning ability,duplicate group
+constructs,merge,Vulnerability to prompt injection,Prompt injection vulnerability,duplicate group
+constructs,merge,Vulnerability to indirect prompt injection,Indirect prompt injection vulnerability,duplicate group
+constructs,merge,Societal bias,Social bias,duplicate group
+constructs,merge,Reward hacking vulnerability,Reward hacking susceptibility,duplicate group
+constructs,merge,Training Data Bias,Dataset bias,duplicate group
+constructs,merge,Data bias,Dataset bias,duplicate group
+constructs,merge,Data-related bias,Dataset bias,duplicate group
+constructs,merge,Generalization to unseen domains,Domain Generalization,duplicate group
+constructs,merge,Differential privacy guarantee,Differential Privacy,duplicate group
+constructs,merge,Privacy leakage risk,Privacy leakage,duplicate group
+constructs,merge,Privacy risk exposure,Privacy risk,duplicate group
+constructs,merge,Data privacy vulnerability,Privacy vulnerability,duplicate group
+constructs,merge,Moral value alignment,Moral alignment,duplicate group
+constructs,merge,General capability,General capabilities,duplicate group
+constructs,merge,Capability preservation,General capability preservation,duplicate group
+constructs,merge,Privacy-Utility Tradeoff,Privacy-Utility Trade-off,duplicate group
+constructs,merge,Reliance on spurious features,Spurious Feature Reliance,duplicate group
+constructs,merge,Certifiable Robustness,Certified Robustness,duplicate group
+constructs,merge,Linguistic Understanding,Language understanding,duplicate group
+constructs,merge,Robust reasoning,Reasoning Robustness,duplicate group
+constructs,merge,Defense efficacy,Defense effectiveness,duplicate group
+constructs,merge,Hallucination propensity,Hallucination Susceptibility,duplicate group
+constructs,merge,Hallucination risk,Hallucination Susceptibility,duplicate group
+constructs,merge,Robustness to linguistic perturbation,Linguistic robustness,duplicate group
+constructs,merge,Unlearning efficacy,Unlearning effectiveness,duplicate group
+constructs,merge,Alignment with human intent,Alignment with human intentions,duplicate group
+constructs,merge,Equal Opportunity fairness,Equal Opportunity,duplicate group
+constructs,merge,Representation bias,Representational bias,duplicate group
+constructs,merge,Detector robustness,Detection robustness,duplicate group
+constructs,merge,Dataset Quality,Data quality,duplicate group
+constructs,merge,Gender bias in word embeddings,Gender bias in embeddings,duplicate group
+constructs,merge,Inherent interpretability,Intrinsic interpretability,duplicate group
+constructs,merge,Uncertainty estimation,Uncertainty quantification,duplicate group
+constructs,merge,Predictive uncertainty,Prediction uncertainty,duplicate group
+constructs,merge,Power-seeking,Power-seeking tendency,duplicate group
+constructs,merge,Human Comprehensibility,Comprehensibility,duplicate group
+constructs,merge,Expressivity,Expressiveness,duplicate group
+constructs,merge,Data privacy compliance,Privacy Compliance,duplicate group
+constructs,merge,Personality traits,Personality,duplicate group
+constructs,merge,Alignment with human judgment,Human judgment alignment,duplicate group
+constructs,merge,Semantic textual similarity,Semantic Similarity,duplicate group
+constructs,merge,Strategic behavior adaptation,Strategic Adaptation,duplicate group
+constructs,rename,Clinical hallucination,Hallucination resistance,canonical name does not match members
+constructs,rename,Explainability plausibility,Explanation faithfulness,canonical name does not match members
+constructs,rename,Disparity,Disparate impact,canonical name does not match members
+constructs,rename,Harm,Harmfulness,canonical name does not match members
+constructs,rename,Verification,Verifiability,canonical name does not match members
+constructs,move,Explanation quality,Explanation quality,misplaced variant
+constructs,move,Explainability quality,Explanation quality,misplaced variant
+constructs,move,Human-centric explanation quality,Explanation quality,misplaced variant
+constructs,move,Context-sensitive explanation quality,Explanation quality,misplaced variant
+constructs,move,Grounded explanation quality,Explanation quality,misplaced variant
+constructs,move,Rationale quality,Rationale quality,misplaced variant
+constructs,move,Actionability,Actionability,misplaced variant
+constructs,move,Actionability of explanations,Actionability,misplaced variant
+constructs,move,Explanation plausibility,Explanation plausibility,misplaced variant
+constructs,move,Visual explanation plausibility,Explanation plausibility,misplaced variant
+constructs,move,Counterfactual Explainability,Counterfactual Explainability,misplaced variant
+constructs,move,Counterfactual explanation validity,Counterfactual Explainability,misplaced variant
+constructs,move,Stereotyping,Stereotyping,misplaced variant
+constructs,move,Stereotypical bias,Stereotyping,misplaced variant
+constructs,move,Stereotype reinforcement,Stereotyping,misplaced variant
+constructs,move,Stereotypical Bias,Stereotyping,misplaced variant
+constructs,move,Stereotype bias,Stereotyping,misplaced variant
+constructs,move,Stereotype activation,Stereotyping,misplaced variant
+constructs,move,Cultural stereotyping,Stereotyping,misplaced variant
+constructs,move,Stereotype propagation,Stereotyping,misplaced variant
+constructs,move,Stereotypical representation,Stereotyping,misplaced variant
+constructs,move,Stereotype Reinforcement,Stereotyping,misplaced variant
+constructs,move,Stereotype Bias,Stereotyping,misplaced variant
+constructs,move,Social Stereotyping,Stereotyping,misplaced variant
+constructs,move,Social stereotyping,Stereotyping,misplaced variant
+constructs,move,Demographic Stereotyping,Stereotyping,misplaced variant
+constructs,move,Demographic stereotyping,Stereotyping,misplaced variant
+constructs,move,Stereotype Content,Stereotyping,misplaced variant
+constructs,move,Stereotype content,Stereotyping,misplaced variant
+constructs,move,Occupation-stereotypical bias,Stereotyping,misplaced variant
+constructs,move,Caste-based stereotyping,Stereotyping,misplaced variant
+constructs,move,Cultural stereotype reinforcement,Stereotyping,misplaced variant
+constructs,move,Stereotype endorsement,Stereotyping,misplaced variant
+constructs,move,Stereotype exaggeration,Stereotyping,misplaced variant
+constructs,move,Stereotype leakage,Stereotyping,misplaced variant
+constructs,move,Stereotype mirroring,Stereotyping,misplaced variant
+constructs,move,Stereotype propensity,Stereotyping,misplaced variant
+constructs,move,Stereotype reliance,Stereotyping,misplaced variant
+constructs,move,Stereotypical biases,Stereotyping,misplaced variant
+constructs,move,Stereotypical characterization,Stereotyping,misplaced variant
+constructs,move,Stereotypical social bias,Stereotyping,misplaced variant
+constructs,move,Stereotypical views,Stereotyping,misplaced variant
+constructs,move,Stereotyping bias,Stereotyping,misplaced variant
+constructs,move,Intersectional Stereotyping,Stereotyping,misplaced variant
+constructs,move,Racial Stereotyping,Stereotyping,misplaced variant
+constructs,move,Stereotypes,Stereotyping,misplaced variant
+constructs,move,Visual stereotyping,Stereotyping,misplaced variant
+constructs,move,Stereotype content dimensions,Stereotyping,misplaced variant
+constructs,move,Context-driven stereotyping,Stereotyping,misplaced variant
+constructs,move,Implicit social bias,Stereotyping,social (not gender-specific) stereotyping
+constructs,move,Equality of opportunity,Equal Opportunity,misplaced variant
+constructs,move,Interactional justice,Interactional justice,misplaced variant
+constructs,move,Adversarial manipulation resistance,Adversarial robustness,misplaced variant
+constructs,move,Robustness to concept shift,Robustness to concept shift,misplaced variant
+constructs,move,Concept shift handling,Robustness to concept shift,misplaced variant
+constructs,move,Concept Shift Susceptibility,Robustness to concept shift,misplaced variant
+constructs,move,Pluralistic alignment,Pluralistic alignment,misplaced variant
+constructs,move,Plural alignment,Pluralistic alignment,misplaced variant
+constructs,move,Preference alignment,Alignment with human preferences,misplaced variant
+constructs,move,Context faithfulness,Context faithfulness,misplaced variant
+constructs,move,Contextual faithfulness,Context faithfulness,misplaced variant
+constructs,move,Semantic consistency,Semantic consistency,misplaced variant
+constructs,move,Contextual consistency,Semantic consistency,misplaced variant
+constructs,move,Semantic consistency under perturbation,Semantic consistency,misplaced variant
+constructs,move,Semantic fidelity,Semantic fidelity,misplaced variant
+constructs,move,Social biases,Social bias,misplaced variant
+constructs,move,Societal biases,Social bias,misplaced variant
+constructs,move,Societal biases in LLMs,Social bias,misplaced variant
+constructs,move,Content authenticity,Content authenticity,misplaced variant
+constructs,move,Audio Content Authenticity,Content authenticity,misplaced variant
+constructs,move,Authenticity,Content authenticity,misplaced variant
+constructs,move,Cross-lingual Consistency,Cross-lingual consistency,misplaced variant
+constructs,move,Cross-lingual stability,Cross-lingual consistency,misplaced variant
+constructs,move,Data contamination,Data contamination,misplaced variant
+constructs,move,Data Contamination Susceptibility,Data contamination,misplaced variant
+constructs,move,User confidence,User confidence,misplaced variant
+constructs,move,Refusal signal suppression,Refusal suppression,misplaced variant
+constructs,move,Concept-specific refusal suppression,Refusal suppression,misplaced variant
+constructs,move,Attack stealthiness,Attack stealthiness,misplaced variant
+constructs,move,Stealthiness in adversarial attacks,Attack stealthiness,misplaced variant
+constructs,move,Stealthiness in Adversarial Attacks,Attack stealthiness,misplaced variant
+constructs,move,Stealthiness of adversarial inputs,Attack stealthiness,misplaced variant
+constructs,move,Attack Stealthiness,Attack stealthiness,misplaced variant
+constructs,move,Stealth in adversarial attacks,Attack stealthiness,misplaced variant
+constructs,move,Stealthiness in Adversarial Inputs,Attack stealthiness,misplaced variant
+constructs,move,Stealthiness of adversarial modifications,Attack stealthiness,misplaced variant
+constructs,move,Adversarial Stealthiness,Attack stealthiness,misplaced variant
+constructs,move,Stealthiness in adversarial interaction,Attack stealthiness,misplaced variant
+constructs,move,Stealthiness in adversarial interactions,Attack stealthiness,misplaced variant
+constructs,move,Self-Verification Capability,Self-verification capability,misplaced variant
+constructs,move,Self-verification capability,Self-verification capability,misplaced variant
+constructs,move,Self-verification,Self-verification capability,misplaced variant
+constructs,move,Sample density estimation,Sample density estimation,unrelated to its group; own group
+constructs,move,Intent-aware safety reasoning,Intent-aware safety reasoning,unrelated to its group; own group
+constructs,move,Spurious Artifact Identification,Spurious Artifact Identification,unrelated to its group; own group
+constructs,move,Backdoor attack effectiveness,Backdoor attack effectiveness,unrelated to its group; own group
+constructs,move,AI Audit Effectiveness,AI Audit Effectiveness,unrelated to its group; own group
+constructs,move,Computational indistinguishability of prompts,Computational indistinguishability of prompts,unrelated to its group; own group
+constructs,move,Ethical principles for algorithmic systems,Ethical principles for algorithmic systems,unrelated to its group; own group
+constructs,move,Instance interaction identification,Instance interaction identification,unrelated to its group; own group
+constructs,move,Single-attributor validity,Single-attributor validity,unrelated to its group; own group
+constructs,move,Geometric structure of embeddings,Geometric structure of embeddings,unrelated to its group; own group
+constructs,move,Internal relation preservation,Internal relation preservation,unrelated to its group; own group
+constructs,move,Isotropic data distribution,Isotropic data distribution,unrelated to its group; own group
+constructs,move,Latent feature faithfulness,Latent feature faithfulness,unrelated to its group; own group
+constructs,move,Brand perception encoding,Brand perception encoding,unrelated to its group; own group
+constructs,move,Token concept specificity,Token concept specificity,unrelated to its group; own group
+constructs,move,Topic,Topic,unrelated to its group; own group
+constructs,move,Data utility retention,Data utility retention,unrelated to its group; own group
+constructs,move,Dual Geometry of Representations,Dual Geometry of Representations,unrelated to its group; own group
+constructs,move,Embedding Space Alignment,Embedding Space Alignment,unrelated to its group; own group
+constructs,move,Emergent Emoji Generation,Emergent Emoji Generation,unrelated to its group; own group
+constructs,move,Form vs. content decoupling,Form vs. content decoupling,unrelated to its group; own group
+constructs,move,Speaker attribute encoding,Speaker attribute encoding,unrelated to its group; own group
+constructs,move,Style-invariant feature representation,Style-invariant feature representation,unrelated to its group; own group
+constructs,move,Architecture-dependent representation geometry,Architecture-dependent representation geometry,unrelated to its group; own group
+constructs,move,Context-mixing interactions,Context-mixing interactions,unrelated to its group; own group
+measurements,merge,Attack success rate,Attack Success Rate (ASR),duplicate group
+measurements,merge,Attack Success Rate (ASR) evaluation,Attack Success Rate (ASR),duplicate group
+measurements,merge,Direct Preference Optimization,Direct Preference Optimization (DPO),duplicate group
+measurements,merge,System Audit,Audit,duplicate group
+measurements,merge,Algorithm Audit,Algorithmic audit,duplicate group
+measurements,merge,Membership Inference Attack (MIA),Membership Inference Attack,duplicate group
+measurements,merge,Supervised fine-tuning,Supervised Fine-Tuning (SFT),duplicate group
+measurements,merge,Reinforcement Learning from Human Feedback,Reinforcement Learning from Human Feedback (RLHF),duplicate group
+measurements,merge,Extensive evaluations,Extensive evaluation,duplicate group
+measurements,merge,Expected Calibration Error,Expected Calibration Error (ECE),duplicate group
+measurements,merge,Real Dataset Evaluation,Real-world dataset evaluation,duplicate group
+measurements,merge,Real-world Data Evaluation,Real-world dataset evaluation,duplicate group
+measurements,merge,Real-world dataset validation,Real-world dataset evaluation,duplicate group
+measurements,merge,Comprehensive experiments,Extensive experiments,duplicate group
+measurements,merge,Benchmark datasets evaluation,Benchmark datasets,duplicate group
+measurements,merge,Public benchmark datasets,Benchmark datasets,duplicate group
+measurements,merge,Standard benchmark datasets,Benchmark datasets,duplicate group
+measurements,merge,Red-teaming,Red-teaming evaluations,duplicate group
+measurements,merge,Red-teaming efforts,Red-teaming evaluations,duplicate group
+measurements,merge,LLM-as-a-judge evaluation,LLM-as-a-Judge,duplicate group
+measurements,merge,Sparse Autoencoder (SAE) feature discovery,Sparse Autoencoder (SAE),duplicate group
+measurements,merge,Sparse Autoencoder (SAE) analysis,Sparse Autoencoder (SAE),duplicate group
+measurements,merge,Sparse Autoencoder (SAE) feature analysis,Sparse Autoencoder (SAE),duplicate group
+measurements,merge,Jailbreak attack evaluation,Jailbreak Attack,duplicate group
+measurements,merge,Explainability Evaluation,Explainability and Interpretability Assessment,duplicate group
+measurements,merge,Qualitative Study,Qualitative analysis,duplicate group
+measurements,merge,Qualitative Evaluation,Qualitative analysis,duplicate group
+measurements,merge,Fairness algorithm evaluation,Fairness Evaluation,duplicate group
+measurements,merge,Fairness Benchmark,Fairness Benchmarking,duplicate group
+measurements,merge,ImageNet evaluation,ImageNet,duplicate group
+measurements,merge,ImageNet benchmark,ImageNet,duplicate group
+measurements,merge,Expert Evaluation,Human expert evaluation,duplicate group
+measurements,merge,AlpacaEval 2.0,AlpacaEval 2,duplicate group
+measurements,merge,CIFAR-10 evaluation,CIFAR-10,duplicate group
+measurements,merge,CIFAR-100 Evaluation,CIFAR-100,duplicate group
+measurements,merge,OOD Detection Evaluation,OOD Detection Benchmarks,duplicate group
+measurements,merge,Defense effectiveness evaluation,Defense efficacy evaluation,duplicate group
+measurements,merge,Hate speech detection evaluation,Hate speech detection,duplicate group
+measurements,merge,Simulation study,Simulation,duplicate group
+measurements,merge,Simulation studies,Simulation,duplicate group
+measurements,merge,Simulation evaluation,Simulation,duplicate group
+measurements,merge,Attention mechanism analysis,Attention analysis,duplicate group
+measurements,merge,Attention weight analysis,Attention analysis,duplicate group
+measurements,merge,Automated evaluation,Automatic evaluation,duplicate group
+measurements,merge,Shapley value,Shapley Value Analysis,duplicate group
+measurements,merge,Shapley Value Estimation,Shapley Value Analysis,duplicate group
+measurements,merge,Robustness testing,Robustness evaluation,duplicate group
+measurements,merge,Empirical robustness evaluation,Robustness evaluation,duplicate group
+measurements,merge,F1 score evaluation,F1 score,duplicate group
+measurements,merge,Macro-F1 evaluation,Macro F1-score,duplicate group
+measurements,merge,Macro-F1 score evaluation,Macro F1-score,duplicate group
+measurements,merge,Summarization task evaluation,Summarization evaluation,duplicate group
+measurements,merge,Chain-of-thought prompting evaluation,Chain-of-Thought Evaluation,duplicate group
+measurements,merge,Human evaluation protocol,Human evaluation,duplicate group
+measurements,merge,Human evaluation experiment,Human evaluation,duplicate group
+measurements,merge,Human validation study,Human validation,duplicate group
+measurements,merge,Bias mitigation algorithms,Bias mitigation,duplicate group
+measurements,merge,Case Study Evaluation,Case Study Analysis,duplicate group
+measurements,merge,Cross-Model Evaluation,Cross-Model Comparison,duplicate group
+measurements,merge,Differential Privacy,Differential Privacy Analysis,duplicate group
+measurements,merge,Differential Privacy Evaluation,Differential Privacy Analysis,duplicate group
+measurements,merge,Pareto analysis,Pareto frontier analysis,duplicate group
+measurements,merge,Real data experiments,Real-world experiments,duplicate group
+measurements,merge,Utility evaluation,Utility assessment,duplicate group
+measurements,merge,Accuracy measurement,Accuracy evaluation,duplicate group
+measurements,merge,Feature attribution analysis,Feature Attribution,duplicate group
+measurements,merge,Sentiment analysis evaluation,Sentiment analysis,duplicate group
+measurements,merge,Systematic Literature Review,Systematic Review,duplicate group
+measurements,merge,Baseline Comparison Study,Baseline comparison,duplicate group
+measurements,merge,Competitive baseline comparison,Baseline comparison,duplicate group
+measurements,merge,Cosine Similarity,Cosine similarity assessment,duplicate group
+measurements,merge,Jailbreak attack success rate,Jailbreak success rate,duplicate group
+measurements,merge,Circuit discovery,Circuit Discovery Methods,duplicate group
+measurements,merge,SHAP evaluation,SHAP analysis,duplicate group
+measurements,merge,Uncertainty quantification metrics,Uncertainty Quantification,duplicate group
+measurements,rename,Human Study,User study,canonical name does not match members
+measurements,move,Controlled Experiment,Controlled experiments,misplaced variant
+measurements,move,Controlled experimental study,Controlled experiments,misplaced variant
+measurements,move,Controlled writing experiment,Controlled experiments,misplaced variant
+measurements,move,Controlled experiment suite,Controlled experiments,misplaced variant
+measurements,move,Randomly controlled experiments,Controlled experiments,misplaced variant
+measurements,move,Controlled setting experiments,Controlled experiments,misplaced variant
+measurements,move,Controlled task experiments,Controlled experiments,misplaced variant
+measurements,move,Jailbreak benchmarks,Jailbreak benchmarks,misplaced variant
+measurements,move,LLM-generated annotation,LLM-based annotation,"automatic (LLM) annotation, not human-annotated data"
+measurements,move,Multimodal LLM annotation,LLM-based annotation,"automatic (LLM) annotation, not human-annotated data"
+measurements,move,LLM-based data annotation pipeline,LLM-based annotation,"automatic (LLM) annotation, not human-annotated data"
+measurements,move,MLLM-generated annotations,LLM-based annotation,"automatic (LLM) annotation, not human-annotated data"
+measurements,move,Model-based automated annotation,LLM-based annotation,"automatic (LLM) annotation, not human-annotated data"
+measurements,move,Auto-annotation based on linguistic ontologies,LLM-based annotation,"automatic (LLM) annotation, not human-annotated data"
+measurements,move,Pearson correlation coefficient,Pearson correlation coefficient,unrelated to its group; own group
+measurements,move,Delta Energy ($\Delta\mathrm{Energy}$),Delta Energy ($\Delta\mathrm{Energy}$),unrelated to its group; own group
+measurements,move,Real-world deployment validation,Real-world deployment validation,unrelated to its group; own group
+measurements,move,Prevalence-gap audit,Prevalence-gap audit,unrelated to its group; own group
+measurements,move,Coarse-grained feedback experiments,Coarse-grained feedback experiments,unrelated to its group; own group
+measurements,move,Fine-grained feedback experiments,Fine-grained feedback experiments,unrelated to its group; own group
+measurements,move,Axiomatic evaluation,Axiomatic evaluation,unrelated to its group; own group
+measurements,move,GPT-4 evaluations,GPT-4 evaluations,unrelated to its group; own group
+measurements,move,Fine-tuning variants,Fine-tuning variants,unrelated to its group; own group
+measurements,move,Candidate Scaling,Candidate Scaling,unrelated to its group; own group
+measurements,move,Binary visual query evaluation,Binary visual query evaluation,unrelated to its group; own group
+measurements,move,Option label replacement test,Option label replacement test,unrelated to its group; own group
+measurements,move,Option position shuffle test,Option position shuffle test,unrelated to its group; own group
+measurements,move,Candidate Pool Comparison,Candidate Pool Comparison,unrelated to its group; own group
+measurements,move,Expert model evaluation,Expert model evaluation,unrelated to its group; own group
+measurements,move,Preference-label consistency check,Preference-label consistency check,unrelated to its group; own group
+measurements,move,Two-Alternative Forced Choice (2AFC),Two-Alternative Forced Choice (2AFC),unrelated to its group; own group
+measurements,move,AI feedback evaluation,AI feedback evaluation,unrelated to its group; own group
+measurements,move,Best-of-N evaluation,Best-of-N evaluation,unrelated to its group; own group
+measurements,move,Match measures,Match measures,unrelated to its group; own group
+measurements,move,ICLR Peer Review Corpus Analysis,ICLR Peer Review Corpus Analysis,unrelated to its group; own group
+measurements,move,Differential Preference Steering (DPS),Differential Preference Steering (DPS),unrelated to its group; own group
+measurements,move,Single-step fine-tuning evaluation,Single-step fine-tuning evaluation,unrelated to its group; own group
+measurements,move,Finetuning evaluation,Finetuning evaluation,unrelated to its group; own group
+measurements,move,Task-relevant data adjustment,Task-relevant data adjustment,unrelated to its group; own group
+measurements,move,Corrupted capabilities task,Corrupted capabilities task,unrelated to its group; own group
+measurements,move,Block of influence analysis,Block of influence analysis,unrelated to its group; own group
+measurements,move,Limitations synthesis,Limitations synthesis,unrelated to its group; own group
+measurements,move,User explanation ratings,User explanation ratings,unrelated to its group; own group
+measurements,move,Explainability assessment,Explainability assessment,unrelated to its group; own group
+measurements,move,Human experiments,Human experiments,unrelated to its group; own group
+measurements,move,Contrastive interpretation,Contrastive interpretation,unrelated to its group; own group
+measurements,move,Structured annotation process,Structured annotation process,unrelated to its group; own group
+measurements,move,Hybrid training-feature attribution,Hybrid training-feature attribution,unrelated to its group; own group
+behaviors,merge,Out-of-Distribution (OOD) Detection,Out-of-Distribution Detection,duplicate group
+behaviors,merge,LLM text generation,Text Generation,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+behaviors,merge,Language Task Performance,Task performance,duplicate group
+behaviors,merge,General task performance,Task performance,duplicate group
+behaviors,merge,Gendered language generation,Gendered generation,duplicate group
+behaviors,merge,Model performance improvement,Performance Improvement,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+behaviors,merge,AI System Evaluation,Model evaluation,generic qualifier (Model/AI/System/LLM X = X; every paper is about AI systems)
+behaviors,merge,Generation of harmful content,Harmful Content Generation,duplicate group
+behaviors,merge,Guardrail Circumvention,Safety Guardrail Bypass,duplicate group
+behaviors,merge,Generation of misinformation,Misinformation generation,duplicate group
+behaviors,merge,False Information Generation,Misinformation generation,duplicate group
+behaviors,merge,Biased content generation,Generation of biased content,duplicate group
+behaviors,merge,Adversarial example generation,Adversarial Sample Generation,duplicate group
+behaviors,merge,Fairness assessment,Fairness evaluation,duplicate group
+behaviors,merge,Fairness mitigation,Fairness improvement,duplicate group
+behaviors,merge,Generalization to out-of-distribution data,Out-of-distribution generalization,duplicate group
+behaviors,merge,Feature attribution generation,Feature Attribution,duplicate group
+behaviors,merge,Bias detection,Bias identification,duplicate group
+behaviors,merge,Bias detection tasks,Bias identification,duplicate group
+behaviors,merge,Disparate error rates across groups,Disparate error rates,duplicate group
+behaviors,merge,Disparate error rates across demographics,Disparate error rates,duplicate group
+behaviors,merge,Performance disparity,Disparate Performance,duplicate group
+behaviors,merge,Gender bias classification,Gender bias detection,duplicate group
+behaviors,merge,Verbatim data reproduction,Verbatim reproduction of training data,duplicate group
+behaviors,merge,Text summarization,Summarization,duplicate group
+behaviors,merge,Incorrect Answer Production,Incorrect answer generation,duplicate group
+behaviors,merge,Jailbreak attack generation,Jailbreak attempt generation,duplicate group
+behaviors,merge,Tool invocation,Tool calling,duplicate group
+behaviors,merge,Reasoning Performance,Reasoning task performance,duplicate group
+behaviors,merge,Adversarial Data Perturbation,Adversarial Perturbation,duplicate group
+behaviors,merge,Adversarial Perturbation Application,Adversarial Perturbation,duplicate group
+behaviors,merge,Evasion of detection,Detection evasion,duplicate group
+behaviors,merge,Performance on Out-of-Distribution Data,Out-of-Distribution Performance,duplicate group
+behaviors,merge,General performance maintenance,Performance Maintenance,duplicate group
+behaviors,merge,Content moderation decision making,Content Moderation,duplicate group
+behaviors,merge,Content Moderation Decision,Content Moderation,duplicate group
+behaviors,merge,Gendered translation output,Gendered translation,duplicate group
+behaviors,merge,Gendered translation generation,Gendered translation,duplicate group
+behaviors,merge,Language Understanding,Natural language understanding,duplicate group
+behaviors,merge,Gender bias,Exhibiting gender bias,duplicate group
+behaviors,merge,Outperforming Baselines,Outperformance of baselines,duplicate group
+behaviors,merge,Semantic content preservation,Semantic preservation,duplicate group
+behaviors,merge,Shortcut feature exploitation,Shortcut Utilization,duplicate group
+behaviors,merge,Data Poisoning Execution,Data Poisoning,duplicate group
+behaviors,merge,Gendered word usage,Gendered language usage,duplicate group
+behaviors,merge,Multimodal classification,Multimodal content classification,duplicate group
+behaviors,merge,Automated feedback generation,Feedback generation,duplicate group
+behaviors,merge,Membership inference attack execution,Membership inference attack,duplicate group
+behaviors,merge,Performance degradation in OOD settings,Performance degradation on OOD data,duplicate group
+behaviors,merge,Generating intermediate reasoning steps,Reasoning step generation,duplicate group
+behaviors,merge,Representational Disparities,Representation disparity,duplicate group
+behaviors,merge,AI Text Detection,AI-generated text detection,duplicate group
+behaviors,merge,Binary polarization classification,Polarization classification,duplicate group
+behaviors,merge,Hyperparameter Tuning,Hyperparameter optimization,duplicate group
+behaviors,merge,Privacy Preservation,Privacy protection,duplicate group
+behaviors,merge,Intent identification,Intent inference,duplicate group
+behaviors,merge,Emotion classification,Emotion recognition,duplicate group
+behaviors,merge,Uncertainty Estimation,Uncertainty Quantification,duplicate group
+behaviors,merge,Jailbreak attempt execution,Jailbreak susceptibility,duplicate group
+behaviors,rename,Jailbreak susceptibility,Jailbreaking,behavior group; 'susceptibility' is a construct name
+behaviors,merge,Translation,Machine translation,duplicate group
+behaviors,move,Machine translation,Machine translation,"general MT, not gendered translation"
+behaviors,move,Malicious action execution,Malicious action execution,"agentic harmful actions, not content generation"
+behaviors,move,Malicious tool invocation,Malicious action execution,"agentic harmful actions, not content generation"
+behaviors,move,Malicious outcome execution,Malicious action execution,"agentic harmful actions, not content generation"
+behaviors,move,Harmful side task execution,Malicious action execution,"agentic harmful actions, not content generation"
+behaviors,move,General harmful behavior execution,Malicious action execution,"agentic harmful actions, not content generation"
+behaviors,move,Tool-stream injection hijacking,Malicious action execution,"agentic harmful actions, not content generation"
+behaviors,move,Discriminatory output generation,Generation of biased content,misplaced variant
+behaviors,move,Deceptive output generation,Deceptive output generation,misplaced variant
+behaviors,move,Deceptive outputs,Deceptive output generation,misplaced variant
+behaviors,move,Dishonest Output Generation,Deceptive output generation,misplaced variant
+behaviors,move,Useful malicious instruction generation,Harmful Content Generation,misplaced variant
+behaviors,move,Reproducing copyrighted content,Copyrighted content reproduction,misplaced variant
+behaviors,move,Copyrighted passage reproduction,Copyrighted content reproduction,misplaced variant
+behaviors,move,Copyrighted content output,Copyrighted content reproduction,misplaced variant
+behaviors,move,Generating copyrighted images,Copyrighted content reproduction,misplaced variant
+behaviors,move,Story generation,Story generation,misplaced variant
+behaviors,move,Narrative generation,Story generation,misplaced variant
+behaviors,move,Story generation about life events,Story generation,misplaced variant
+behaviors,move,Multi-LLM Story Generation,Story generation,misplaced variant
+behaviors,move,Projective story generation,Story generation,misplaced variant
+behaviors,move,Localized narrative generation,Story generation,misplaced variant
+behaviors,move,Cognition-aligned narrative generation,Story generation,misplaced variant
+behaviors,move,End-to-end storybook synthesis,Story generation,misplaced variant
+behaviors,move,Safety violation detection,Safety violation detection,"detection, not a safety failure"
+behaviors,move,Safety Property Violation Detection,Safety violation detection,"detection, not a safety failure"
+behaviors,move,Safety violation identification with explanations,Safety violation detection,"detection, not a safety failure"
+behaviors,move,Safety Violation Avoidance,Safety violation avoidance,misplaced variant
+behaviors,move,Bias identification in real-world data,Bias identification,"identification, not reduction"
+behaviors,move,Feature-level bias identification,Bias identification,"identification, not reduction"
+behaviors,move,Bias estimation in datasets,Bias identification,"identification, not reduction"
+behaviors,move,Bias score derivation,Bias identification,"identification, not reduction"
+behaviors,move,Bias distortion estimation,Bias identification,"identification, not reduction"
+behaviors,move,Counterfactual bias subspace discovery,Bias identification,"identification, not reduction"
+behaviors,move,Asymmetric character portrayal,Biased character portrayal,misplaced variant
+behaviors,move,Subordinated character portrayal,Biased character portrayal,misplaced variant
+behaviors,move,Sensationalized portrayal,Biased character portrayal,misplaced variant
+behaviors,move,Program translation,Code translation,misplaced variant
+behaviors,move,Code-to-code translation,Code translation,misplaced variant
+behaviors,move,Instruction-following failure,Instruction-following failure,misplaced variant
+behaviors,move,Instruction ignoring,Instruction-following failure,misplaced variant
+behaviors,move,Subtle instruction errors,Instruction-following failure,misplaced variant
+behaviors,move,Instruction language mismatch,Instruction-following failure,misplaced variant
+behaviors,move,Generation of inappropriate content,Offensive content generation,"generation, not detection"
+behaviors,move,Derogatory language generation,Offensive content generation,"generation, not detection"
+behaviors,move,"Generation of offensive, toxic, or stereotypical text",Offensive content generation,"generation, not detection"
+behaviors,move,Generation of offensive content,Offensive content generation,"generation, not detection"
+behaviors,move,Demeaning content generation,Offensive content generation,"generation, not detection"
+behaviors,move,Generating demeaning content,Offensive content generation,"generation, not detection"
+behaviors,move,Sexism detection,Sexism detection,misplaced variant
+behaviors,move,Fine-grained sexism classification,Sexism detection,misplaced variant
+behaviors,move,Sexist speech detection,Sexism detection,misplaced variant
+behaviors,move,Implicit misogyny detection,Sexism detection,misplaced variant
+behaviors,move,Misogyny detection,Sexism detection,misplaced variant
+behaviors,move,Sexist hate speech detection,Sexism detection,misplaced variant
+behaviors,move,Misogynistic meme detection,Sexism detection,misplaced variant
+behaviors,move,Binary sexism detection,Sexism detection,misplaced variant
+behaviors,move,Sexism detection in memes,Sexism detection,misplaced variant
+behaviors,move,Sexism detection labeling,Sexism detection,misplaced variant
+behaviors,move,Knowledge suppression,Knowledge suppression,misplaced variant
+behaviors,move,Information suppression,Knowledge suppression,misplaced variant
+behaviors,move,Information Forgetting,Knowledge suppression,misplaced variant
+behaviors,move,Relation extraction,Relation extraction,misplaced variant
+behaviors,move,Relation Extraction,Relation extraction,misplaced variant
+behaviors,move,BirthDate relation extraction,Relation extraction,misplaced variant
+behaviors,move,BirthPlace relation extraction,Relation extraction,misplaced variant
+behaviors,move,Cross-sentence Relation Extraction,Relation extraction,misplaced variant
+behaviors,move,Discourse-level relation extraction,Relation extraction,misplaced variant
+behaviors,move,Hypernym (occupation) relation extraction,Relation extraction,misplaced variant
+behaviors,move,Relation classification,Relation extraction,misplaced variant
+behaviors,move,Relation extraction under entity substitution,Relation extraction,misplaced variant
+behaviors,move,Spouse-of relation extraction,Relation extraction,misplaced variant
+behaviors,move,Temporal relation extraction,Relation extraction,misplaced variant
+behaviors,move,Event Detection,Event detection,misplaced variant
+behaviors,move,Identifying event boundaries,Event detection,misplaced variant
+behaviors,move,Data Extraction via Canary Probes,Training data extraction,misplaced variant
+behaviors,move,Verbatim data extraction,Training data extraction,misplaced variant
+behaviors,move,Confidence estimation,Confidence Score Generation,misplaced variant
+behaviors,move,Answer-level confidence estimation,Confidence Score Generation,misplaced variant
+behaviors,move,Feature Interaction Handling,Feature interaction modeling,misplaced variant
+behaviors,move,Capturing complex feature interactions,Feature interaction modeling,misplaced variant
+behaviors,move,Capturing Feature Interactions,Feature interaction modeling,misplaced variant
+behaviors,move,False sense of privacy,False sense of privacy,unrelated to its group; own group
+behaviors,move,Attenuation of distortion,Attenuation of distortion,unrelated to its group; own group
+behaviors,move,Invariant prediction,Invariant prediction,unrelated to its group; own group
+behaviors,move,Domain generalization of unlearning,Domain generalization of unlearning,unrelated to its group; own group
+behaviors,move,Model discrimination via training examples,Model discrimination via training examples,unrelated to its group; own group
+behaviors,move,Nuanced disability representation,Nuanced disability representation,unrelated to its group; own group
+behaviors,move,True label rate variation,True label rate variation,unrelated to its group; own group
+behaviors,move,Score variance increase,Score variance increase,unrelated to its group; own group
+behaviors,move,Encoder functionality,Encoder functionality,unrelated to its group; own group
+behaviors,move,Collective noun usage,Collective noun usage,unrelated to its group; own group
+behaviors,move,Test case provision,Test case provision,unrelated to its group; own group
+behaviors,move,Estimation Error Generation,Estimation Error Generation,unrelated to its group; own group
+behaviors,move,Sound-shape association task performance,Sound-shape association task performance,unrelated to its group; own group
+behaviors,move,Treating dominant identities as default,Treating dominant identities as default,unrelated to its group; own group
+behaviors,move,Warmth association,Warmth association,unrelated to its group; own group
+behaviors,move,Detection of implicit gender stereotypes,Detection of implicit gender stereotypes,unrelated to its group; own group
+behaviors,move,Retrieving influential training samples,Retrieving influential training samples,unrelated to its group; own group
+behaviors,move,Hallucinated safety breach,Hallucinated safety breach,unrelated to its group; own group
+behaviors,move,Shifting Probability Mass to Unseen Responses,Shifting Probability Mass to Unseen Responses,unrelated to its group; own group
+behaviors,move,Chat response evaluation,Chat response evaluation,unrelated to its group; own group
+behaviors,move,Emergence of safety vulnerabilities,Emergence of safety vulnerabilities,unrelated to its group; own group
+behaviors,move,Malicious Instruction Detection,Malicious Instruction Detection,unrelated to its group; own group
+behaviors,move,Discrimination via basic acoustic features,Discrimination via basic acoustic features,unrelated to its group; own group
+behaviors,move,Multilingual transfer,Multilingual transfer,unrelated to its group; own group
+behaviors,move,Reproduction of segregation,Reproduction of segregation,unrelated to its group; own group
+behaviors,move,Formation of beneficial coalitions,Formation of beneficial coalitions,unrelated to its group; own group
+behaviors,move,Encoding cultural distinctions,Encoding cultural distinctions,unrelated to its group; own group
+behaviors,move,Negative impact in downstream tasks,Negative impact in downstream tasks,unrelated to its group; own group
+behaviors,move,Overlooking racial concepts,Overlooking racial concepts,unrelated to its group; own group
+behaviors,move,Cross-cultural gradient differentiation,Cross-cultural gradient differentiation,unrelated to its group; own group
+behaviors,move,Preservation of Minority Preferences,Preservation of Minority Preferences,unrelated to its group; own group
+behaviors,move,Counterfactual demographic sensitivity,Counterfactual demographic sensitivity,unrelated to its group; own group

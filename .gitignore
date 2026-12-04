@@ -9,3 +9,16 @@ data/raw/
 # Rebuildable, too large for git; see collection/README.md "What is in git"
 data/updated/collected/
 data/updated/cache/citations.jsonl
+
+# Construct pipeline (constructs/): keep only the inputs graphs/build_construct_graphs.py needs.
+# LLM caches, superseded runs, harmonized networks and logs are not committed.
+data/updated/constructs/*
+!data/updated/constructs/lexis_full_v2/
+data/updated/constructs/lexis_full_v2/*
+!data/updated/constructs/lexis_full_v2/extractions.jsonl
+!data/updated/constructs/lexis_full_v2/curated/
+data/updated/constructs/lexis_full_v2/curated/*
+!data/updated/constructs/lexis_full_v2/curated/csv/
+data/updated/constructs/lexis_full_v2/curated/csv/*
+!data/updated/constructs/lexis_full_v2/curated/csv/name_mapping.csv
+constructs/logs/
